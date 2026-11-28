@@ -1,0 +1,1151 @@
+{
+  "fecha": "2026-11-05 17:46:40.366343+00:00",
+  "cuenta": "5f61f0858390fb7f",
+  "enviar": true,
+  "ciclo": 85,
+  "modo": "paper",
+  "tiempos_segundos": {
+    "supervision": 17.891,
+    "descarga": 22.813,
+    "calibracion": 1.234,
+    "pendientes": 5.797,
+    "entradas_individuales": 5.813,
+    "ventas_garantizadas": 14.641,
+    "deteccion_payoff": 9.906,
+    "deteccion_bs": 6.422,
+    "entradas_paquetes": 26.469
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 156.265,
+    "duracion_trabajo_segundos": 111.61,
+    "exceso_intervalo_segundos": 101.61,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 62.626
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 26.5,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 37,
+    "descarga": 71,
+    "calibracion": 0,
+    "pendientes": 12,
+    "entradas_individuales": 12,
+    "ventas_garantizadas": 30,
+    "deteccion_payoff": 19,
+    "deteccion_bs": 12,
+    "entradas_paquetes": 54
+  },
+  "riesgo": [
+    {
+      "contrato": "EQT261120C00053000",
+      "estado": "vigilando",
+      "bid": "0.78",
+      "precio_control": "0.78",
+      "fuente_control": "bid",
+      "fecha_control": "2026-11-05T17:47:03.252161+00:00",
+      "entrada": "0.97",
+      "stop_loss": "0.72",
+      "cierre_por_perdida_activo": true,
+      "politica_version": 2,
+      "pnl_limite_usd": "-933.80",
+      "ganancia_minima_usd": "492.20",
+      "emergencia": false
+    },
+    {
+      "contrato": "EQT261120C00052500",
+      "estado": "vigilando",
+      "bid": "0.93",
+      "precio_control": "0.93",
+      "fuente_control": "bid",
+      "fecha_control": "2026-11-05T17:47:17.131089+00:00",
+      "entrada": "1.13",
+      "stop_loss": "0.82",
+      "cierre_por_perdida_activo": true,
+      "politica_version": 2,
+      "pnl_limite_usd": "-234.30",
+      "ganancia_minima_usd": "128.70",
+      "emergencia": false
+    },
+    {
+      "contrato": "EQT261127C00053000",
+      "estado": "vigilando",
+      "bid": "0.98",
+      "precio_control": "0.98",
+      "fuente_control": "bid",
+      "fecha_control": "2026-11-05T17:47:12.916544+00:00",
+      "entrada": "1.19",
+      "stop_loss": "0.79",
+      "cierre_por_perdida_activo": true,
+      "politica_version": 2,
+      "pnl_limite_usd": "-89.20",
+      "ganancia_minima_usd": "58.80",
+      "emergencia": false
+    },
+    {
+      "contrato": "VLO261120P00350000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261218P00060000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00052500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00054000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261204P00054000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261204P00053000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "COP261120P00135000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00052000",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [
+    {
+      "paquete": "ac61216c3fc77381d4237593",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00095000",
+        "VLO261218C00185000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "dc610b986605ed0e409c6dc9",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261218P00530000",
+        "VLO261218P00580000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "4cbd46e78d3341d9eb0698aa",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_butterfly",
+      "estructura": "butterfly",
+      "estrategia": "butterfly",
+      "tipo": "put",
+      "numero_patas": 3,
+      "etiqueta_estrategia": "Butterfly put por limites de payoff",
+      "symbols": [
+        "VLO261218P00470000",
+        "VLO261218P00500000",
+        "VLO261218P00530000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "e2b55079ebf49ca82dfc94fd",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00155000",
+        "VLO261218C00185000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "bc222a77b16bcbf24c93ccdb",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261218P00530000",
+        "VLO261218P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "3402aaf3aac835dd44adbeac",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_butterfly",
+      "estructura": "butterfly",
+      "estrategia": "butterfly",
+      "tipo": "put",
+      "numero_patas": 3,
+      "etiqueta_estrategia": "Butterfly put por limites de payoff",
+      "symbols": [
+        "VLO261113P00537500",
+        "VLO261113P00542500",
+        "VLO261113P00547500"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "ffc9ad65fb837e83a6345b90",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00095000",
+        "VLO261218C00130000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "f67b6dcdd1ae747a0bd2633d",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00520000",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "49a23709ab2df1648568b4ab",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_butterfly",
+      "estructura": "butterfly",
+      "estrategia": "butterfly",
+      "tipo": "put",
+      "numero_patas": 3,
+      "etiqueta_estrategia": "Butterfly put por limites de payoff",
+      "symbols": [
+        "VLO261120P00560000",
+        "VLO261120P00590000",
+        "VLO261120P00620000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "e4c978420cbb6d7fe9ae5372",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00095000",
+        "VLO261218C00110000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "7a3b9824a0b6821b78f9c649",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00560000",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "447d2362a7177df9119fc1f5",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00080000",
+        "VLO261218C00185000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "7214f15c21889161c04da30d",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00465000",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "41ff2a0dbad1a7e4352f7cfa",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00095000",
+        "VLO261218C00160000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "722c4e408a0739f03215938a",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00462500",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "1c4b1ae9b0c025ac3b395d05",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00095000",
+        "VLO261218C00175000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "1fa6c7b80506542e066c510c",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261113P00550000",
+        "VLO261113P00570000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "8ad08da1af71650ef96d5dd6",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00135000",
+        "VLO261218C00185000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "93146e930755425e70c3443e",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00442500",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "4bc3482f3ff9550cbe9b29ad",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00095000",
+        "VLO261218C00115000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "1d272776cd0f01bfa91ccbd2",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00620000",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "308b8ca1dad82bacedc67f9c",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00055000",
+        "VLO261218C00065000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "31cbc9890f3b8a4e763278da",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261113P00537500",
+        "VLO261113P00542500"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "cb61f2091595e0693e9f39bb",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261127C00225000",
+        "VLO261127C00250000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "bbc216f22171eebf53fdce17",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00520000",
+        "VLO261120P00590000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "189198a60b69bac481d33a55",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00080000",
+        "VLO261218C00130000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "2cb36614932444c0ffa98a3e",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261113P00537500",
+        "VLO261113P00547500"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "2847e6dddcba705e5188b8eb",
+      "ticker": "VLO",
+      "estado": "pending_new",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00560000",
+        "VLO261120P00590000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "orden": {
+        "order_class": "mleg",
+        "qty": "2",
+        "type": "limit",
+        "limit_price": "-33.04",
+        "time_in_force": "day",
+        "client_order_id": "fer-bfo-175bd58aa2b54affacc7c96b09ec2c2d",
+        "legs": [
+          {
+            "symbol": "VLO261120P00560000",
+            "ratio_qty": "1",
+            "side": "buy",
+            "position_intent": "buy_to_open"
+          },
+          {
+            "symbol": "VLO261120P00590000",
+            "ratio_qty": "1",
+            "side": "sell",
+            "position_intent": "sell_to_open"
+          }
+        ]
+      },
+      "piso_neto_usd": "301.40",
+      "evidencia": "simulacion_indicative",
+      "garantia_reservada_usd": "6005.20",
+      "valor_bs": null,
+      "ventaja_bs_usd": null,
+      "margen_modelo_usd": null,
+      "perdida_liquidacion_inicial_usd": "354.60",
+      "holgura_entrada_usd": "1.00",
+      "techo_economico_entrada": "-30.026",
+      "holgura_stop_usd": "5.0",
+      "profundidad_salida": 3,
+      "oi_verificado": null,
+      "oi_sin_verificar": [],
+      "enviado": true
+    },
+    {
+      "paquete": "278ec7f9952374a94d16a11a",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00530000",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "1f78bd709daecd25c06acd52",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261218P00530000",
+        "VLO261218P00560000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "073f275a0cee180af01265a3",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00455000",
+        "VLO261120P00630000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "c9abf17681f85b7e1c12bf0a",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261211P00530000",
+        "VLO261211P00560000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "ff6b7510124c4116ff7afc99",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261106P00470000",
+        "VLO261106P00512500"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "9166a7e6161681edede08aa3",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00520000",
+        "VLO261120P00610000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    },
+    {
+      "paquete": "f681acce5038111153033857",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261113P00550000",
+        "VLO261113P00552500"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Conciliacion posterior a cancelacion: esperar otra revision antes de abrir estos contratos"
+    },
+    {
+      "paquete": "195983a4b401139ac5649024",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00465000",
+        "VLO261120P00590000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Contrato/paquete con posicion u orden abierta"
+    },
+    {
+      "paquete": "ae633e220cd099d3dc208acf",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00560000",
+        "VLO261120P00610000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Contrato/paquete con posicion u orden abierta"
+    },
+    {
+      "paquete": "57520c5fc919100c0dc4d1e4",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261120P00462500",
+        "VLO261120P00590000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Contrato/paquete con posicion u orden abierta"
+    }
+  ],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [
+    {
+      "contrato": "EQT261127C00053000",
+      "estado": "omitida",
+      "motivo": "Posicion existente"
+    },
+    {
+      "contrato": "EQT261204C00052000",
+      "estado": "omitida",
+      "motivo": "Liquidez: open interest insuficiente o desconocido (EQT261204C00052000)"
+    },
+    {
+      "contrato": "EQT261113C00051000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 84% de aciertos"
+    },
+    {
+      "contrato": "EQT261113C00049500",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 91% de aciertos"
+    },
+    {
+      "contrato": "EQT261120P00052500",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261120P00051000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261204P00053000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261204P00052000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261204P00051000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261113P00051000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261113P00053000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261127P00053000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261120P00052000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "COP261218C00115000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    }
+  ],
+  "ventas_garantizadas": [
+    {
+      "contrato": "EQT261120P00052500",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261120P00051000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261204P00053000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261204P00052000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261204P00051000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261113P00051000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261113P00053000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261127P00053000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261120P00052000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "COP261218C00115000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    }
+  ],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 38,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 9966,
+      "vertical_call": 23568,
+      "butterfly_put": 12727,
+      "vertical_put": 28336
+    },
+    "por_familia": {
+      "inconsistencia_vertical": 35,
+      "inconsistencia_butterfly": 3
+    },
+    "descartes": {
+      "Quote antigua/futura": 39699,
+      "Spread ancho/cruzado": 28972,
+      "Profundidad de salida insuficiente para una unidad completa": 2
+    },
+    "oportunidades": 38,
+    "por_ticker": {
+      "VLO": {
+        "vertical_put": 23,
+        "butterfly_put": 3,
+        "vertical_call": 12
+      }
+    }
+  },
+  "paquetes_revisados": [
+    {
+      "paquete": "1e8d0e0d9ca2436edacd3442",
+      "symbols": [
+        "VLO261113P00545000",
+        "VLO261113P00552500"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "el paquete ya no conserva ventaja neta de payoff",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 116.264,
+      "limite_anterior": "-8.57",
+      "cantidad_anterior": "2",
+      "estado_broker": "canceled"
+    },
+    {
+      "paquete": "0f2ed2cce9dd4c947610755a",
+      "symbols": [
+        "VLO261106P00477500",
+        "VLO261106P00490000",
+        "VLO261106P00502500"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "el paquete ya no conserva ventaja neta de payoff",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 102.849,
+      "limite_anterior": "-0.34",
+      "cantidad_anterior": "2",
+      "estado_broker": "canceled"
+    },
+    {
+      "paquete": "3492ef74cd4cfcc5a44c3691",
+      "symbols": [
+        "VLO261113P00520000",
+        "VLO261113P00540000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "el paquete ya no conserva ventaja neta de payoff",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 100.436,
+      "limite_anterior": "-21.08",
+      "cantidad_anterior": "2",
+      "estado_broker": "canceled"
+    }
+  ],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 2376,
+      "venta_cubierta": 2866
+    },
+    "descartes": {
+      "Quote antigua/futura": 2410,
+      "venta sin opcion protectora liquida/valida": 35,
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 2832
+    },
+    "oportunidades": 0,
+    "ventas": {
+      "COP261218C00115000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 5 spreads: Quote antigua/futura",
+      "EQT261113P00051000": "SIN ENTRADA: 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261113P00053000": "SIN ENTRADA: 2 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261120P00051000": "SIN ENTRADA: 2 spreads: Quote antigua/futura; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261120P00052000": "SIN ENTRADA: 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 2 spreads: Quote antigua/futura",
+      "EQT261120P00052500": "SIN ENTRADA: 5 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261127P00053000": "SIN ENTRADA: 2 spreads: Quote antigua/futura; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261204P00051000": "SIN ENTRADA: 1 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261204P00052000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: Quote antigua/futura",
+      "EQT261204P00053000": "SIN ENTRADA: 3 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 130,
+          "venta_cubierta": 227
+        },
+        "descartes": {
+          "Quote antigua/futura": 173,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 184
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 356,
+          "venta_cubierta": 454
+        },
+        "descartes": {
+          "Quote antigua/futura": 354,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 456
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "venta_cubierta": 111,
+          "butterfly": 72
+        },
+        "descartes": {
+          "Quote antigua/futura": 65,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 118
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 1818,
+          "venta_cubierta": 2074
+        },
+        "descartes": {
+          "Quote antigua/futura": 1818,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 2074
+        },
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 6
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 4,
+      "planes_aprobados": 2
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 35
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 3
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 854,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 180,
+    "aperturas_con_fills_hoy": 1,
+    "pendientes_sin_fills": 1,
+    "parciales_activas": 0
+  }
+}

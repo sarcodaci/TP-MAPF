@@ -1,0 +1,216 @@
+{
+  "fecha": "2026-11-24 18:44:33.427532+00:00",
+  "cuenta": "5f61f0858390fb7f",
+  "enviar": true,
+  "ciclo": 89,
+  "modo": "paper",
+  "modelo_precio": "heston",
+  "aperturas_habilitadas": true,
+  "tiempos_segundos": {
+    "supervision": 6.438,
+    "descarga": 8.672,
+    "calibracion": 9.062,
+    "pendientes": 0.031,
+    "entradas_individuales": 1.844,
+    "ventas_garantizadas": 1.984,
+    "deteccion_payoff": 3.719,
+    "deteccion_bs": 0.078,
+    "entradas_paquetes": 0.0
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 35.813,
+    "duracion_trabajo_segundos": 32.484,
+    "exceso_intervalo_segundos": 22.484,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 16.485
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 0.0,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 10,
+    "descarga": 29,
+    "calibracion": 5,
+    "pendientes": 0,
+    "entradas_individuales": 3,
+    "ventas_garantizadas": 3,
+    "deteccion_payoff": 5,
+    "deteccion_bs": 0,
+    "entradas_paquetes": 0
+  },
+  "riesgo": [
+    {
+      "contrato": "VLO261120P00350000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261113P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261120P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261127P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "DVN261204P00048000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "VLO261218P00430000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "VLO261218P00415000",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [
+    {
+      "contrato": "DVN261204C00041500",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    }
+  ],
+  "ventas_garantizadas": [
+    {
+      "contrato": "DVN261204C00041500",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    }
+  ],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 0,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 5333,
+      "vertical_call": 13385,
+      "butterfly_put": 8064,
+      "vertical_put": 20360
+    },
+    "por_familia": {},
+    "descartes": {
+      "Quote antigua/futura": 22900,
+      "Spread ancho/cruzado": 18620,
+      "Quotes no sincronizadas": 839,
+      "Liquidacion inicial y holgura consumen stop: 388.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 495.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 627.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 599.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 477.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 321.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 507.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 472.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 535.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 337.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 400.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 402.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 579.60+5.0 >= 50.0 USD/unidad": 1
+    },
+    "oportunidades": 0,
+    "por_ticker": {}
+  },
+  "paquetes_revisados": [],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 810,
+      "venta_cubierta": 1033
+    },
+    "descartes": {
+      "Modelo Heston del paquete desactualizado": 854,
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 989,
+      "venta sin opcion protectora liquida/valida": 14
+    },
+    "oportunidades": 0,
+    "ventas": {
+      "DVN261204C00041500": "SIN ENTRADA: 1 spreads: Modelo Heston del paquete desactualizado"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 390,
+          "venta_cubierta": 479
+        },
+        "descartes": {
+          "Modelo Heston del paquete desactualizado": 400,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 469
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 418,
+          "venta_cubierta": 545
+        },
+        "descartes": {
+          "Modelo Heston del paquete desactualizado": 443,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 520
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "butterfly": 2,
+          "venta_cubierta": 9
+        },
+        "descartes": {
+          "Modelo Heston del paquete desactualizado": 11
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {},
+        "descartes": {},
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 0,
+    "modelo_precio": "heston"
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 0,
+      "planes_aprobados": 0
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 351,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 0,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 0,
+    "parciales_activas": 0
+  }
+}

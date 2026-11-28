@@ -1,0 +1,415 @@
+{
+  "fecha": "2026-11-19 15:54:30.108333+00:00",
+  "cuenta": "5f61f0858390fb7f",
+  "enviar": true,
+  "ciclo": 40,
+  "modo": "paper",
+  "modelo_precio": "heston",
+  "aperturas_habilitadas": true,
+  "tiempos_segundos": {
+    "supervision": 6.218,
+    "descarga": 7.625,
+    "calibracion": 4.14,
+    "pendientes": 0.0,
+    "entradas_individuales": 1.5,
+    "ventas_garantizadas": 0.0,
+    "deteccion_payoff": 3.296,
+    "deteccion_bs": 0.015,
+    "entradas_paquetes": 2.532
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 28.797,
+    "duracion_trabajo_segundos": 25.891,
+    "exceso_intervalo_segundos": 15.891,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 15.311
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 2.5,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 12,
+    "descarga": 32,
+    "calibracion": 6,
+    "pendientes": 0,
+    "entradas_individuales": 3,
+    "ventas_garantizadas": 0,
+    "deteccion_payoff": 6,
+    "deteccion_bs": 0,
+    "entradas_paquetes": 5
+  },
+  "riesgo": [
+    {
+      "contrato": "VLO261120P00350000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261218P00060000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261113P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261120P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261127P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261218P00057500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "COP261120P00140000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "DVN261204P00048000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "DVN261204P00043500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "DVN261127P00042000",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [
+    {
+      "paquete": "2da32d99fcf377657d4b5bcb",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261127P00455000",
+        "VLO261127P00510000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "modelo_precio": "payoff",
+      "contrato_vendido": null,
+      "presupuesto_disponible_usd": "14914.77",
+      "reserva_minima_paquete_usd": "5502.60",
+      "reserva_otras_posiciones_usd": "39100.0",
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    }
+  ],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [],
+  "ventas_garantizadas": [],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 1,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 5032,
+      "vertical_call": 12164,
+      "butterfly_put": 7692,
+      "vertical_put": 18670
+    },
+    "por_familia": {
+      "inconsistencia_vertical": 1
+    },
+    "descartes": {
+      "Quote antigua/futura": 4482,
+      "Spread ancho/cruzado": 21462,
+      "Quotes no sincronizadas": 6287,
+      "Liquidacion inicial y holgura consumen stop: 1163.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1234.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1014.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1186.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1250.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1601.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1088.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1647.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 786.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1375.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1670.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1442.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1743.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1107.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1547.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1675.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1857.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 910.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 516.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 593.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 530.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 677.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 670.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 650.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 583.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 654.60+5.0 >= 50.0 USD/unidad": 5,
+      "Liquidacion inicial y holgura consumen stop: 732.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 689.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 627.60+5.0 >= 50.0 USD/unidad": 4,
+      "Liquidacion inicial y holgura consumen stop: 591.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 706.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 692.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 681.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 734.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 478.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 425.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 756.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 518.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 582.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 671.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 477.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 704.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 843.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 721.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 751.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 653.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 415.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 776.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 633.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 604.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 691.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 634.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 863.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 282.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 550.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 888.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 889.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 780.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 948.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 723.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 952.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 371.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 595.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 824.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 243.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 156.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 857.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 949.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1268.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 931.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1003.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1475.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 630.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 600.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 509.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 580.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 251.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 610.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 321.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 296.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 367.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 188.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 397.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 469.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 540.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 211.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 361.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 570.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 462.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 533.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 204.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 563.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 376.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 447.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 118.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 645.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 316.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 675.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 861.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 232.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 441.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 421.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 429.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 811.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1224.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1229.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1175.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1603.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 948.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 876.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 520.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 853.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 480.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 523.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 437.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 611.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 584.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 345.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 549.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 485.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 659.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 702.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 632.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 453.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 393.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 597.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 460.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 657.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 950.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 435.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 330.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 375.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 270.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 641.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 579.60+5.0 >= 50.0 USD/unidad": 1,
+      "Profundidad de salida insuficiente para una unidad completa": 1,
+      "Liquidacion inicial y holgura consumen stop: 1741.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1223.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 744.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 565.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 455.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 151.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 194.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 741.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 1785.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1265.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1900.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1864.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1231.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 737.60+5.0 >= 50.0 USD/unidad": 3,
+      "Liquidacion inicial y holgura consumen stop: 845.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 449.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 828.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 630.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 953.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 640.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 740.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 445.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 651.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 556.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 493.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 747.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 859.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 542.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 404.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 303.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 486.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 224.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 180.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 328.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 725.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 811.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 673.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 572.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 755.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 660.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 757.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 274.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1668.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1417.20+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 498.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 508.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 727.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 803.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 813.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1031.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 664.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 882.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 594.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 849.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1014.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1024.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 1242.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 614.60+5.0 >= 50.0 USD/unidad": 2,
+      "Liquidacion inicial y holgura consumen stop: 624.60+5.0 >= 50.0 USD/unidad": 1,
+      "Liquidacion inicial y holgura consumen stop: 842.60+5.0 >= 50.0 USD/unidad": 1
+    },
+    "oportunidades": 1,
+    "por_ticker": {
+      "VLO": {
+        "vertical_put": 1
+      }
+    }
+  },
+  "paquetes_revisados": [],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "venta_cubierta": 39,
+      "butterfly": 18
+    },
+    "descartes": {
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 34,
+      "Modelo Heston del paquete desactualizado": 23,
+      "venta sin opcion protectora liquida/valida": 2
+    },
+    "oportunidades": 0,
+    "ventas": {},
+    "por_ticker": {
+      "COP": {
+        "analizadas": {},
+        "descartes": {},
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "venta_cubierta": 39,
+          "butterfly": 18
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 34,
+          "Modelo Heston del paquete desactualizado": 23
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {},
+        "descartes": {},
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {},
+        "descartes": {},
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 0,
+    "modelo_precio": "heston"
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 0,
+      "planes_aprobados": 0
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 1
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 124,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 0,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 0,
+    "parciales_activas": 0
+  }
+}

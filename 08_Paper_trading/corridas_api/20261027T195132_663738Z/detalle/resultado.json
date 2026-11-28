@@ -1,0 +1,133 @@
+{
+  "fecha": "2026-10-27 19:51:27.477846+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 24,
+  "modo": "paper",
+  "riesgo": [
+    {
+      "contrato": "COP261113C00145000",
+      "bid": "6.55",
+      "precio_control": "6.55",
+      "fuente_control": "bid",
+      "fecha_control": "2026-10-27T19:51:17.454641402Z",
+      "entrada": "6.6",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    },
+    {
+      "contrato": "COP261120C00160000",
+      "bid": "1.4",
+      "precio_control": "1.4",
+      "fuente_control": "bid",
+      "fecha_control": "2026-10-27T19:51:25.342894816Z",
+      "entrada": "1.63",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    }
+  ],
+  "butterflies": [
+    {
+      "estado": "bloqueado_asignacion_o_posicion_ajena"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_revisados": [],
+  "paquetes_detectados": 11,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 6926,
+      "venta_cubierta": 8127
+    },
+    "descartes": {
+      "ventaja B&S neta insuficiente o venta sin credito": 13837,
+      "venta sin opcion protectora liquida/valida": 38,
+      "Quote antigua/futura": 796,
+      "Quotes no sincronizadas": 409
+    },
+    "oportunidades": 11,
+    "ventas": {
+      "COP261120P00130000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 spread excesivo; 1 profundidad insuficiente)",
+      "COP261218P00130000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 spread excesivo; 1 profundidad insuficiente)",
+      "COP261218P00135000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EOG261218P00155000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "VLO261113P00487500": "SIN ENTRADA: 42 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "VLO261113P00520000": "7 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "VLO261218P00450000": "SIN ENTRADA: 8 spreads: ventaja B&S neta insuficiente o venta sin credito"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 958,
+          "venta_cubierta": 1353
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 2007,
+          "Quote antigua/futura": 255,
+          "Quotes no sincronizadas": 49
+        },
+        "candidatos": 0
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 466,
+          "venta_cubierta": 688
+        },
+        "descartes": {
+          "Quote antigua/futura": 541,
+          "Quotes no sincronizadas": 99,
+          "ventaja B&S neta insuficiente o venta sin credito": 514
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 628,
+          "venta_cubierta": 715
+        },
+        "descartes": {
+          "Quotes no sincronizadas": 261,
+          "ventaja B&S neta insuficiente o venta sin credito": 1080
+        },
+        "candidatos": 2
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 4874,
+          "venta_cubierta": 5371
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 10236
+        },
+        "candidatos": 9
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "contrato": "VLO261120C00430000",
+      "prima_maxima": "7650.00",
+      "orden": {
+        "symbol": "VLO261120C00430000",
+        "qty": "9",
+        "side": "buy",
+        "type": "limit",
+        "limit_price": "8.50",
+        "time_in_force": "day",
+        "position_intent": "buy_to_open",
+        "client_order_id": "fer-bs-5bc356f9087a4018836ca34a8e53e1d5"
+      },
+      "feed": "indicative",
+      "oi_verificado": true,
+      "estado": "pending_new",
+      "id": "4d187f7d-6a95-481a-a2d5-706df94a0fed"
+    },
+    {
+      "contrato": "VLO261120P00350000",
+      "estado": "omitida",
+      "motivo": "Cobertura: ticker ya reservado en este ciclo"
+    }
+  ]
+}

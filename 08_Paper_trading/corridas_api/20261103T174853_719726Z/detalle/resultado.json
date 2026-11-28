@@ -1,0 +1,341 @@
+{
+  "fecha": "2026-11-03 17:48:48.167798+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 5,
+  "modo": "paper",
+  "tiempos_segundos": {
+    "supervision": 10.219,
+    "descarga": 31.531,
+    "deteccion_payoff": 9.281,
+    "calibracion": 11.812,
+    "pendientes": 2.593,
+    "deteccion_bs": 13.375,
+    "entradas_paquetes": 4.0,
+    "entradas_individuales": 1.782,
+    "ventas_garantizadas": 11.891
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 79.563,
+    "duracion_trabajo_segundos": 97.875,
+    "exceso_intervalo_segundos": 87.875,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 52.517
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 11.9,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 16,
+    "descarga": 51,
+    "deteccion_payoff": 8,
+    "calibracion": 8,
+    "pendientes": 4,
+    "deteccion_bs": 12,
+    "entradas_paquetes": 6,
+    "entradas_individuales": 3,
+    "ventas_garantizadas": 21
+  },
+  "riesgo": [
+    {
+      "contrato": "COP261120P00152500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "COP261127P00152500",
+      "estado": "cierre_bloqueado",
+      "motivo": "Quote de cierre antigua o futura"
+    },
+    {
+      "contrato": "DVN261218P00047500",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 3,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 12640,
+      "vertical_call": 29878,
+      "butterfly_put": 11479,
+      "vertical_put": 25698
+    },
+    "por_familia": {
+      "inconsistencia_vertical": 3
+    },
+    "descartes": {
+      "Quote antigua/futura": 46860,
+      "Spread ancho/cruzado": 24950,
+      "Quotes no sincronizadas": 158
+    },
+    "oportunidades": 3,
+    "por_ticker": {
+      "VLO": {
+        "vertical_put": 1,
+        "vertical_call": 2
+      }
+    }
+  },
+  "butterflies": [
+    {
+      "paquete": "239051237e3bae053f3c4ee3",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261106P00550000",
+        "VLO261106P00557500"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "80986b77af134180eca8eb81",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261120C00220000",
+        "VLO261120C00240000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "a8dd82c3e06869d72e27c588",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261120C00220000",
+        "VLO261120C00260000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Presupuesto/profundidad insuficiente"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_revisados": [
+    {
+      "paquete": "52236b638286828939d89c64",
+      "symbols": [
+        "VLO261120P00510000",
+        "VLO261120P00530000",
+        "VLO261120P00550000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "el paquete ya no conserva ventaja neta de payoff",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 85.625,
+      "limite_anterior": "-2.33",
+      "cantidad_anterior": "1",
+      "estado_broker": "canceled"
+    }
+  ],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 5480,
+      "venta_cubierta": 6600
+    },
+    "descartes": {
+      "Quote antigua/futura": 5069,
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 6660,
+      "ventaja B&S neta insuficiente o venta sin credito": 351,
+      "venta sin opcion protectora liquida/valida": 50
+    },
+    "oportunidades": 0,
+    "ventas": {
+      "COP261120P00125000": "SIN ENTRADA: ninguna opcion protectora aprobada (1 strike fuera del rango cruzado o validacion insuficiente)",
+      "DVN261218P00050000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EQT261120P00053000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EQT261120P00056000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: Quote antigua/futura",
+      "VLO261218P00440000": "SIN ENTRADA: 7 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 5 spreads: Quote antigua/futura",
+      "VLO261218P00450000": "SIN ENTRADA: 9 spreads: Quote antigua/futura; 4 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "VLO261218P00510000": "SIN ENTRADA: 15 spreads: Quote antigua/futura; 4 spreads: ventaja preliminar neta insuficiente para recalibrar paquete"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1016,
+          "venta_cubierta": 1390
+        },
+        "descartes": {
+          "Quote antigua/futura": 892,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1346,
+          "ventaja B&S neta insuficiente o venta sin credito": 168
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 962,
+          "venta_cubierta": 1150
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1224,
+          "Quote antigua/futura": 819,
+          "ventaja B&S neta insuficiente o venta sin credito": 69
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "butterfly": 250,
+          "venta_cubierta": 321
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 352,
+          "Quote antigua/futura": 161,
+          "ventaja B&S neta insuficiente o venta sin credito": 58
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 3252,
+          "venta_cubierta": 3739
+        },
+        "descartes": {
+          "Quote antigua/futura": 3197,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 3738,
+          "ventaja B&S neta insuficiente o venta sin credito": 56
+        },
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 10
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 0,
+      "planes_aprobados": 0
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 3
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 33,
+  "modelos_actualizados": true,
+  "decisiones": [
+    {
+      "contrato": "COP261120P00125000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "EQT261120P00053000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "DVN261218P00050000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00450000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00440000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00510000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    }
+  ],
+  "ventas_garantizadas": [
+    {
+      "contrato": "COP261120P00125000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "EQT261120P00053000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "DVN261218P00050000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00450000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00440000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00510000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    }
+  ],
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 18,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 0,
+    "parciales_activas": 0
+  }
+}

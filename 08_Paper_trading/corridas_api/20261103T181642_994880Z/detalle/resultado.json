@@ -1,0 +1,262 @@
+{
+  "fecha": "2026-11-03 18:16:33.000746+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 15,
+  "modo": "paper",
+  "tiempos_segundos": {
+    "supervision": 9.296999999962281,
+    "descarga": 22.89100000000326,
+    "deteccion_payoff": 16.70299999997951,
+    "calibracion": 13.172000000020489,
+    "pendientes": 8.78100000001723,
+    "deteccion_bs": 7.030999999959022
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 238.875
+  },
+  "etapa_actual": "entradas_paquetes",
+  "en_proceso": true,
+  "segundos_etapa": 185.6,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 14,
+    "descarga": 62,
+    "deteccion_payoff": 14,
+    "calibracion": 14,
+    "pendientes": 15,
+    "deteccion_bs": 4
+  },
+  "riesgo": [
+    {
+      "contrato": "COP261120P00152500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "COP261127P00152500",
+      "estado": "cierre_bloqueado",
+      "motivo": "Quote de cierre antigua o futura"
+    },
+    {
+      "contrato": "DVN261218P00047500",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 263,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 12354,
+      "vertical_call": 29387,
+      "butterfly_put": 11283,
+      "vertical_put": 25329
+    },
+    "por_familia": {
+      "inconsistencia_butterfly": 37,
+      "inconsistencia_vertical": 226
+    },
+    "descartes": {
+      "Quote antigua/futura": 17564,
+      "Spread ancho/cruzado": 29881,
+      "Quotes no sincronizadas": 516
+    },
+    "oportunidades": 263,
+    "por_ticker": {
+      "VLO": {
+        "butterfly_call": 24,
+        "vertical_call": 153,
+        "butterfly_put": 13,
+        "vertical_put": 73
+      }
+    }
+  },
+  "butterflies": [],
+  "entradas_revisadas": [],
+  "paquetes_revisados": [
+    {
+      "paquete": "23ccc7c27ef9c43f86c47200",
+      "symbols": [
+        "VLO261218P00580000",
+        "VLO261218P00620000",
+        "VLO261218P00660000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "Espera maxima sin fills agotada (243s >= 120s)",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 242.671,
+      "limite_anterior": "-2.08",
+      "cantidad_anterior": "2",
+      "estado_broker": "canceled"
+    },
+    {
+      "paquete": "5221542c231cd152b71353bf",
+      "symbols": [
+        "VLO261106P00540000",
+        "VLO261106P00550000",
+        "VLO261106P00560000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "Espera maxima sin fills agotada (226s >= 120s)",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 225.823,
+      "limite_anterior": "-1.65",
+      "cantidad_anterior": "1",
+      "estado_broker": "canceled"
+    },
+    {
+      "paquete": "a5c44c34e01db08304168c96",
+      "symbols": [
+        "VLO261218C00080000",
+        "VLO261218C00280000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "Espera maxima sin fills agotada (183s >= 120s)",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 183.411,
+      "limite_anterior": "-200.91",
+      "cantidad_anterior": "2",
+      "estado_broker": "canceled"
+    },
+    {
+      "paquete": "130d98fae1d2dd4a8eff070d",
+      "symbols": [
+        "VLO261113P00510000",
+        "VLO261113P00540000",
+        "VLO261113P00570000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "Espera maxima sin fills agotada (169s >= 120s)",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 169.448,
+      "limite_anterior": "-2.64",
+      "cantidad_anterior": "1",
+      "estado_broker": "canceled"
+    },
+    {
+      "paquete": "e9753c119caccd2af865849f",
+      "symbols": [
+        "VLO261127P00540000",
+        "VLO261127P00550000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "Espera maxima sin fills agotada (129s >= 120s)",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 129.108,
+      "limite_anterior": "-12.09",
+      "cantidad_anterior": "1",
+      "estado_broker": "canceled"
+    }
+  ],
+  "paquetes_detectados": 9,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 5674,
+      "venta_cubierta": 6804
+    },
+    "descartes": {
+      "Quote antigua/futura": 2041,
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 6846,
+      "ventaja B&S neta insuficiente o venta sin credito": 3582,
+      "venta sin opcion protectora liquida/valida": 52
+    },
+    "oportunidades": 9,
+    "ventas": {
+      "COP261120C00135000": "SIN ENTRADA: 7 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 9 spreads: Quote antigua/futura",
+      "COP261127P00146000": "SIN ENTRADA: 4 spreads: ventaja B&S neta insuficiente o venta sin credito; 6 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "DVN261106C00052000": "SIN ENTRADA: ninguna opcion protectora aprobada (3 strike fuera del rango cruzado o validacion insuficiente)",
+      "EQT261106P00054000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 grupo de calibracion insuficiente para este contrato; 1 spread excesivo)",
+      "EQT261113P00054000": "SIN ENTRADA: 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261113P00055000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261113P00056000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: Quote antigua/futura",
+      "EQT261120P00052500": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261120P00055000": "SIN ENTRADA: 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 2 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EQT261120P00056000": "SIN ENTRADA: 4 spreads: Quote antigua/futura; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261218P00057500": "SIN ENTRADA: 2 spreads: Quote antigua/futura; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "VLO261218P00490000": "7 spreads cubiertos candidatos; ver resultado del ejecutor."
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1330,
+          "venta_cubierta": 1686
+        },
+        "descartes": {
+          "Quote antigua/futura": 1106,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1653,
+          "ventaja B&S neta insuficiente o venta sin credito": 257
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 966,
+          "venta_cubierta": 1137
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1210,
+          "Quote antigua/futura": 750,
+          "ventaja B&S neta insuficiente o venta sin credito": 143
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "venta_cubierta": 318,
+          "butterfly": 256
+        },
+        "descartes": {
+          "Quote antigua/futura": 185,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 345,
+          "ventaja B&S neta insuficiente o venta sin credito": 44
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 3122,
+          "venta_cubierta": 3663
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 3638,
+          "ventaja B&S neta insuficiente o venta sin credito": 3138
+        },
+        "candidatos": 9
+      }
+    },
+    "por_familia": {
+      "modelo_vertical": 9
+    },
+    "ajustes_referencia_comun": 7
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 2,
+      "planes_aprobados": 1
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 226
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 37
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 9
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 170
+}

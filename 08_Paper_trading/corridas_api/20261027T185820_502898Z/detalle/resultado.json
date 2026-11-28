@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-10-27 18:58:16.081673+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 48,
+  "modo": "paper",
+  "riesgo": [],
+  "butterflies": [
+    {
+      "paquete": "2ccd1ec9980f650f0d1b4850",
+      "ticker": "COP",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "COP261120C00125000",
+        "COP261120C00146000"
+      ],
+      "contrato_vendido": "COP261120C00125000",
+      "motivo": "Liquidez: open interest insuficiente o desconocido (COP261120C00146000)"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_detectados": 1,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 6686,
+      "venta_cubierta": 8320
+    },
+    "descartes": {
+      "ventaja B&S neta insuficiente o venta sin credito": 13210,
+      "Quote antigua/futura": 1501,
+      "venta sin opcion protectora liquida/valida": 44,
+      "Quotes no sincronizadas": 294
+    },
+    "oportunidades": 1,
+    "ventas": {
+      "COP261106P00150000": "SIN ENTRADA: 8 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00130000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 spread excesivo; 1 profundidad insuficiente)",
+      "COP261120P00134000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00135000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00137000": "SIN ENTRADA: 4 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00140000": "SIN ENTRADA: 7 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00142000": "SIN ENTRADA: 9 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00145000": "SIN ENTRADA: 12 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261218P00135000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261218P00150000": "SIN ENTRADA: 4 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EOG261106P00155000": "SIN ENTRADA: ninguna opcion protectora aprobada (9 spread excesivo)",
+      "EOG261218P00140000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 spread excesivo)",
+      "EOG261218P00145000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "VLO261218C00480000": "SIN ENTRADA: ninguna opcion protectora aprobada (8 strike fuera del rango calibrado; 4 spread excesivo)"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1002,
+          "venta_cubierta": 1500
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1643,
+          "Quote antigua/futura": 620,
+          "Quotes no sincronizadas": 238
+        },
+        "candidatos": 1
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 436,
+          "venta_cubierta": 713
+        },
+        "descartes": {
+          "Quote antigua/futura": 881,
+          "ventaja B&S neta insuficiente o venta sin credito": 212,
+          "Quotes no sincronizadas": 56
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 678,
+          "venta_cubierta": 764
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1442
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 4570,
+          "venta_cubierta": 5343
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 9913
+        },
+        "candidatos": 0
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "contrato": "COP261113C00150000",
+      "estado": "omitida",
+      "motivo": "Cobertura: ya hay opcion o pendiente del ticker; esperar fills antes de agregar"
+    },
+    {
+      "contrato": "COP261113C00145000",
+      "estado": "omitida",
+      "motivo": "Liquidez: open interest insuficiente o desconocido (COP261113C00145000)"
+    }
+  ]
+}

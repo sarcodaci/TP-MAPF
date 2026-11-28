@@ -1,0 +1,184 @@
+{
+  "modelo": {
+    "csv_snapshot": "C:\\Users\\jimol\\Documents\\TP_1_final\\TP_1_final\\08_Paper_trading\\corridas_api\\20261028T154005_828171Z\\detalle\\snapshot_modelo.csv",
+    "csv_tasa": "C:\\Users\\jimol\\Documents\\TP_1_final\\TP_1_final\\08_Paper_trading\\corridas_api\\20261028T154005_828171Z\\detalle\\tasa_libre_riesgo.csv",
+    "csv_historico": "opciones_limpias.csv",
+    "tickers": [
+      "COP",
+      "EOG",
+      "MPC",
+      "VLO"
+    ],
+    "estrategia_paper": "mixta",
+    "butterfly_habilitada": true,
+    "butterfly_max_paquetes": null,
+    "butterfly_max_abiertas": null,
+    "butterfly_presupuesto_usd": null,
+    "butterfly_ganancia_min_usd": 2.0,
+    "butterfly_comision_contrato": 0.65,
+    "butterfly_stop_usd": 50.0,
+    "butterfly_edad_quote_segundos": 60,
+    "butterfly_desfase_segundos": 2,
+    "butterfly_min_open_interest": 20,
+    "cobertura_delta": true,
+    "enviar_cobertura": true,
+    "max_nocional_cobertura": null,
+    "max_edad_delta_segundos": 1200,
+    "usar_quote_date": true,
+    "venc_objetivo": "2026-12-18",
+    "usar_tasa_real": true,
+    "r": 0.04,
+    "spread_max": 0.25,
+    "spread_abs_max": 0.004,
+    "T_max": 0.6,
+    "moneyness_min": 0.7,
+    "moneyness_max": 1.35,
+    "iv_min": 0.05,
+    "iv_max": 1.5,
+    "min_size": 1,
+    "liq_prof_calib": 2,
+    "liq_edad_max": 1,
+    "liq_prof_exec": 2,
+    "liq_spread_exec": 0.25,
+    "liq_vol_exec": 1,
+    "liq_exigir_vol": true,
+    "N_IV": 200,
+    "grado_smile": 2,
+    "min_pts_smile": 5,
+    "rango_x_min": 0.06,
+    "eps_rel": 1e-09,
+    "N_candidatos": [
+      8,
+      10,
+      12,
+      15,
+      18,
+      20,
+      25
+    ],
+    "max_override": 20.0,
+    "tol_forward": 1e-06,
+    "exigir_arbol_confiable": true,
+    "umbral_senal": 0.01,
+    "spread_senal": 0.25,
+    "capital_paper": 100000.0,
+    "riesgo_por_trade": null,
+    "riesgo_total_max": null,
+    "mult_contrato": 100,
+    "k_divergencia": 1.0,
+    "stop_pct_long": 0.5,
+    "stop_mult_short": 2.5,
+    "tp_frac": 0.6,
+    "dias_min_venc": 0,
+    "exigir_vida_min": true,
+    "p_be_max": 0.85,
+    "max_contratos": null,
+    "graficar": false,
+    "dir_salida": "C:\\Users\\jimol\\Documents\\TP_1_final\\TP_1_final\\Parte_2\\resultados",
+    "vencimiento_minimo": null,
+    "horizonte_paper_dias": 65,
+    "exigir_margen_numerico": true,
+    "stop_fallback": true,
+    "continuar_si_falla_datos": true,
+    "ventas_cubiertas": true,
+    "butterfly_modelo_bs": true,
+    "todos_vencimientos": true,
+    "vencimiento_maximo": "2026-12-18",
+    "minutos_antes_cierre": 60,
+    "seguimiento_segundos": 0,
+    "bs_rmse_iv_max": 0.15,
+    "descargar_todos_strikes": true,
+    "hilos_datos": 4,
+    "limite_ejecutable": true,
+    "verticales_por_paquete": true,
+    "butterfly_desfase_indicative_segundos": 30,
+    "reevaluar_pendientes_segundos": 90,
+    "cerrar_por_perdida": false,
+    "min_open_interest": 20,
+    "oi_obligatorio": false,
+    "perfil_paper": "activo",
+    "modelo_precio": "bs",
+    "monitoreo_continuo": true,
+    "feed_opciones": "indicative",
+    "salida_simple": true,
+    "max_edad_modelo_segundos": 1200,
+    "cierre_sesion": "2026-10-28T16:00:00-04:00",
+    "diagnostico_paquetes_bs": {
+      "analizadas": {
+        "butterfly": 5714,
+        "venta_cubierta": 6637
+      },
+      "descartes": {
+        "Quote antigua/futura": 2741,
+        "Quotes no sincronizadas": 218,
+        "ventaja B&S neta insuficiente o venta sin credito": 9387,
+        "venta sin opcion protectora liquida/valida": 36
+      },
+      "oportunidades": 5,
+      "ventas": {
+        "COP261030C00150000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+        "COP261030C00155000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 spread excesivo)",
+        "COP261030P00142000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 spread excesivo)",
+        "COP261106C00150000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito",
+        "COP261106C00152500": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+        "COP261120C00125000": "3 spreads cubiertos candidatos; ver resultado del ejecutor.",
+        "COP261120C00150000": "SIN ENTRADA: 3 spreads: ventaja B&S neta insuficiente o venta sin credito",
+        "COP261218C00145000": "SIN ENTRADA: 5 spreads: ventaja B&S neta insuficiente o venta sin credito",
+        "EOG261218P00140000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 spread excesivo)",
+        "MPC261218P00330000": "SIN ENTRADA: ninguna opcion protectora aprobada (6 strike fuera del rango calibrado)"
+      },
+      "por_ticker": {
+        "COP": {
+          "analizadas": {
+            "butterfly": 624,
+            "venta_cubierta": 869
+          },
+          "descartes": {
+            "Quote antigua/futura": 809,
+            "Quotes no sincronizadas": 182,
+            "ventaja B&S neta insuficiente o venta sin credito": 499
+          },
+          "candidatos": 3
+        },
+        "EOG": {
+          "analizadas": {
+            "butterfly": 462,
+            "venta_cubierta": 672
+          },
+          "descartes": {
+            "Quote antigua/futura": 1011,
+            "Quotes no sincronizadas": 36,
+            "ventaja B&S neta insuficiente o venta sin credito": 87
+          },
+          "candidatos": 0
+        },
+        "MPC": {
+          "analizadas": {
+            "butterfly": 814,
+            "venta_cubierta": 877
+          },
+          "descartes": {
+            "Quote antigua/futura": 921,
+            "ventaja B&S neta insuficiente o venta sin credito": 768
+          },
+          "candidatos": 2
+        },
+        "VLO": {
+          "analizadas": {
+            "butterfly": 3814,
+            "venta_cubierta": 4219
+          },
+          "descartes": {
+            "ventaja B&S neta insuficiente o venta sin credito": 8033
+          },
+          "candidatos": 0
+        }
+      }
+    }
+  },
+  "enviar": true,
+  "presupuesto": null,
+  "max_trades": null,
+  "contratos": null,
+  "feed": "indicative"
+}

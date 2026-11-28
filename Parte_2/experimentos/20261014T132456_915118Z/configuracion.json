@@ -1,0 +1,62 @@
+{
+  "alcance": "experimento_simulado_no_backtest_historico",
+  "ordenes_enviadas": 0,
+  "comparacion": "C:\\Users\\jimol\\Documents\\TP_1_final\\TP_1_final\\Parte_2\\resultados\\20261013T231738_831959Z\\comparacion_modelos.csv",
+  "sha256_comparacion": "9587767e299867491a4012abdaf23260ad6366d5081428f484755a52f2828aab",
+  "sha256_codigo": {
+    "experimento_monte_carlo.py": "5fd26c3208be9595c3f13105195063cb914f407b2fd04a0f218a19346f62ae3a",
+    "ibt_mapf_parte2.py": "c5f4ff22e08b77e350fd24db8efc9144478f0f76332dc6ca2c77509248f5658b",
+    "ibt_mapf.py": "3a9b89880d4932024b5a116b445eb2fd1085491dd4a2ec8e5e957271a0d8217b"
+  },
+  "versiones": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1"
+  },
+  "configuracion": {
+    "semilla": 2026,
+    "n_MC": [
+      1000,
+      5000,
+      20000
+    ],
+    "replicas_precio": 20,
+    "replicas_cobertura": 5,
+    "n_simulaciones_cobertura": 2000,
+    "pasos_cobertura": [
+      6,
+      18,
+      36
+    ],
+    "costo_proporcional": 0.001,
+    "escenarios": {
+      "base_Q": {
+        "factor_vol": 1.0,
+        "shock_spot": 0.0
+      },
+      "volatilidad_x1_5": {
+        "factor_vol": 1.5,
+        "shock_spot": 0.0
+      },
+      "caida_inicial_10pct": {
+        "factor_vol": 1.0,
+        "shock_spot": -0.1
+      }
+    },
+    "dir_salida": "C:\\Users\\jimol\\Documents\\TP_1_final\\TP_1_final\\Parte_2\\experimentos"
+  },
+  "mult_contrato": 100,
+  "convenciones": {
+    "T": "ACT/365",
+    "r": "continuo anual",
+    "sigma": "anual",
+    "precio": "USD por unidad de subyacente",
+    "cobertura": "USD por contrato",
+    "carry": "q=r-log(F/S0)/T continuo, no calendario de dividendos",
+    "prima": "BS comun; error positivo = superavit terminal",
+    "diferencia": "Leland menos BS, pareada a nivel de replica",
+    "incertidumbre": "IC Student-t aproximado entre replicas; no es incertidumbre de modelo",
+    "seleccion": "call mas cercana al forward; parametros y frecuencias exogenos sin optimizacion"
+  }
+}

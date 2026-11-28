@@ -1,0 +1,44 @@
+{
+  "estado": "completado_con_limitaciones",
+  "filas": 72,
+  "excluidos": {
+    "EOG": "overrides 31.9% > 20%"
+  },
+  "fraccion_media_caminos_fuera_grid_ibt": 0.6656833333333333,
+  "snapshot": "C:\\Users\\jimol\\Documents\\TP_1_final\\TP_1_final\\08_Paper_trading\\corridas_api\\20261014T192823_509122Z\\snapshot_modelo.csv",
+  "sha256_snapshot": "18e81014d811361b41f69421e7075e9d879e9b4445f5eba64b48fd080b455538",
+  "fecha_snapshot": "2026-10-14",
+  "escenarios": {
+    "base_Q": {
+      "factor_vol": 1.0,
+      "shock_spot": 0.0
+    },
+    "caida_10pct": {
+      "factor_vol": 1.0,
+      "shock_spot": -0.1
+    },
+    "suba_10pct": {
+      "factor_vol": 1.0,
+      "shock_spot": 0.1
+    },
+    "volatilidad_x1_5": {
+      "factor_vol": 1.5,
+      "shock_spot": 0.0
+    }
+  },
+  "supuestos": {
+    "costo_acciones_por_lado": 0.001,
+    "financiacion": 0.1,
+    "caja_tasa": 0.0,
+    "shorting": 0.03
+  },
+  "alcance": "stress_simulado_Q_opciones_long_europeas_hipoteticas; cartera_actual_por_separado",
+  "limitaciones": [
+    "No acredita fills ni rentabilidad",
+    "IBT congelado con interpolacion y extremos constantes",
+    "Sin ejercicio anticipado, dividendos discretos, cola ni margen broker",
+    "Contratos ilustrativos liquidos, no posiciones ejecutadas",
+    "Caminos entre tickers no representan una cartera correlacionada; resultados por contrato"
+  ],
+  "ordenes_enviadas": 0
+}

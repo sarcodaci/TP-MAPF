@@ -1,0 +1,612 @@
+{
+  "fecha": "2026-11-03 18:25:20.264446+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 4,
+  "modo": "paper",
+  "tiempos_segundos": {
+    "supervision": 7.5,
+    "descarga": 12.86,
+    "calibracion": 3.5,
+    "pendientes": 0.032,
+    "entradas_individuales": 8.234,
+    "ventas_garantizadas": 37.672,
+    "deteccion_payoff": 9.234,
+    "deteccion_bs": 10.031,
+    "entradas_paquetes": 0.031
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 71.485,
+    "duracion_trabajo_segundos": 89.984,
+    "exceso_intervalo_segundos": 79.984,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 26.406
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 0.0,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 12,
+    "descarga": 44,
+    "calibracion": 0,
+    "pendientes": 0,
+    "entradas_individuales": 15,
+    "ventas_garantizadas": 65,
+    "deteccion_payoff": 10,
+    "deteccion_bs": 10,
+    "entradas_paquetes": 0
+  },
+  "riesgo": [
+    {
+      "contrato": "COP261120P00152500",
+      "estado": "cierre_bloqueado",
+      "motivo": "Quote de cierre antigua o futura"
+    },
+    {
+      "contrato": "COP261127P00152500",
+      "estado": "cierre_bloqueado",
+      "motivo": "Quote de cierre antigua o futura"
+    },
+    {
+      "contrato": "DVN261218P00047500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00054000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261218P00055000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00055000",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [
+    {
+      "contrato": "EQT261127C00056000",
+      "prima_maxima": "1340.00",
+      "orden": {
+        "symbol": "EQT261127C00056000",
+        "qty": "10",
+        "side": "buy",
+        "type": "limit",
+        "limit_price": "1.34",
+        "time_in_force": "day",
+        "position_intent": "buy_to_open",
+        "client_order_id": "fer-bs-6917b9c815144debb36f29312b722b32"
+      },
+      "feed": "indicative",
+      "oi_verificado": true,
+      "cobertura_acciones_habilitada": false,
+      "reserva_cobertura_usd": "0.0",
+      "estado": "pending_new",
+      "id": "10c6adf2-43e0-437c-99c0-6f5b52baf028"
+    },
+    {
+      "contrato": "EQT261204C00053000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: Objetivo neto y ticks exceden el valor de convergencia del modelo"
+    },
+    {
+      "contrato": "VLO261218C00330000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 87% de aciertos"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261218P00055000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "VLO261218C00460000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "DVN261218C00057500",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "VLO261218C00440000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "EQT261120P00055000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261120P00054000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261113P00056000",
+      "orden": {
+        "symbol": "EQT261113P00056000",
+        "qty": "1",
+        "side": "sell",
+        "type": "limit",
+        "limit_price": "2.12",
+        "time_in_force": "day",
+        "position_intent": "sell_to_open",
+        "client_order_id": "fer-garant-3f0627d7bc944c88bda686fa98542488"
+      },
+      "garantia_reservada_usd": "5600.0",
+      "estrategia": "put_con_efectivo",
+      "estado": "enviada",
+      "respuesta": {
+        "id": "eb3a970a-497b-4bac-a1b9-03ef7e58fa08",
+        "client_order_id": "fer-garant-3f0627d7bc944c88bda686fa98542488",
+        "created_at": "2026-11-03T18:26:09.529873508Z",
+        "updated_at": "2026-11-03T18:26:09.529942001Z",
+        "submitted_at": "2026-11-03T18:26:09.521368511Z",
+        "filled_at": null,
+        "expired_at": null,
+        "canceled_at": null,
+        "failed_at": null,
+        "replaced_at": null,
+        "replaced_by": null,
+        "replaces": null,
+        "asset_id": "4f075d4f-ac3a-45cb-a1ad-4d4b9c37571f",
+        "symbol": "EQT261113P00056000",
+        "asset_class": "us_option",
+        "notional": null,
+        "qty": "1",
+        "filled_qty": "0",
+        "filled_avg_price": null,
+        "order_class": "simple",
+        "order_type": "limit",
+        "type": "limit",
+        "side": "sell",
+        "position_intent": "sell_to_open",
+        "time_in_force": "day",
+        "limit_price": "2.12",
+        "stop_price": null,
+        "status": "pending_new",
+        "extended_hours": false,
+        "legs": null,
+        "trail_percent": null,
+        "trail_price": null,
+        "hwm": null,
+        "subtag": null,
+        "source": null,
+        "expires_at": "2026-11-03T21:00:00Z"
+      }
+    },
+    {
+      "contrato": "EQT261127P00055000",
+      "orden": {
+        "symbol": "EQT261127P00055000",
+        "qty": "1",
+        "side": "sell",
+        "type": "limit",
+        "limit_price": "2.02",
+        "time_in_force": "day",
+        "position_intent": "sell_to_open",
+        "client_order_id": "fer-garant-141f4974f6414ad081a5a94aeb3a5658"
+      },
+      "garantia_reservada_usd": "5500.0",
+      "estrategia": "put_con_efectivo",
+      "estado": "enviada",
+      "respuesta": {
+        "id": "cbce31a1-c27e-4c8c-8f0b-0add60f3b391",
+        "client_order_id": "fer-garant-141f4974f6414ad081a5a94aeb3a5658",
+        "created_at": "2026-11-03T18:26:13.614433275Z",
+        "updated_at": "2026-11-03T18:26:13.614500125Z",
+        "submitted_at": "2026-11-03T18:26:13.594240135Z",
+        "filled_at": null,
+        "expired_at": null,
+        "canceled_at": null,
+        "failed_at": null,
+        "replaced_at": null,
+        "replaced_by": null,
+        "replaces": null,
+        "asset_id": "75ca96bd-c0ff-43d1-8581-f34bfeaa31e4",
+        "symbol": "EQT261127P00055000",
+        "asset_class": "us_option",
+        "notional": null,
+        "qty": "1",
+        "filled_qty": "0",
+        "filled_avg_price": null,
+        "order_class": "simple",
+        "order_type": "limit",
+        "type": "limit",
+        "side": "sell",
+        "position_intent": "sell_to_open",
+        "time_in_force": "day",
+        "limit_price": "2.02",
+        "stop_price": null,
+        "status": "pending_new",
+        "extended_hours": false,
+        "legs": null,
+        "trail_percent": null,
+        "trail_price": null,
+        "hwm": null,
+        "subtag": null,
+        "source": null,
+        "expires_at": "2026-11-03T21:00:00Z"
+      }
+    },
+    {
+      "contrato": "EQT261113P00055000",
+      "estado": "omitida",
+      "motivo": "Venta sin ventaja suficiente al recotizar"
+    },
+    {
+      "contrato": "COP261127P00148000",
+      "estado": "omitida",
+      "motivo": "Liquidez: open interest insuficiente o desconocido (COP261127P00148000)"
+    },
+    {
+      "contrato": "VLO261218P00470000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00500000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00460000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00490000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "COP261218P00150000",
+      "estado": "omitida",
+      "motivo": "Venta sin ventaja suficiente al recotizar"
+    },
+    {
+      "contrato": "DVN261204C00040000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    }
+  ],
+  "ventas_garantizadas": [
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261218P00055000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "VLO261218C00460000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "DVN261218C00057500",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "VLO261218C00440000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "EQT261120P00055000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261120P00054000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "EQT261113P00056000",
+      "orden": {
+        "symbol": "EQT261113P00056000",
+        "qty": "1",
+        "side": "sell",
+        "type": "limit",
+        "limit_price": "2.12",
+        "time_in_force": "day",
+        "position_intent": "sell_to_open",
+        "client_order_id": "fer-garant-3f0627d7bc944c88bda686fa98542488"
+      },
+      "garantia_reservada_usd": "5600.0",
+      "estrategia": "put_con_efectivo",
+      "estado": "enviada",
+      "respuesta": {
+        "id": "eb3a970a-497b-4bac-a1b9-03ef7e58fa08",
+        "client_order_id": "fer-garant-3f0627d7bc944c88bda686fa98542488",
+        "created_at": "2026-11-03T18:26:09.529873508Z",
+        "updated_at": "2026-11-03T18:26:09.529942001Z",
+        "submitted_at": "2026-11-03T18:26:09.521368511Z",
+        "filled_at": null,
+        "expired_at": null,
+        "canceled_at": null,
+        "failed_at": null,
+        "replaced_at": null,
+        "replaced_by": null,
+        "replaces": null,
+        "asset_id": "4f075d4f-ac3a-45cb-a1ad-4d4b9c37571f",
+        "symbol": "EQT261113P00056000",
+        "asset_class": "us_option",
+        "notional": null,
+        "qty": "1",
+        "filled_qty": "0",
+        "filled_avg_price": null,
+        "order_class": "simple",
+        "order_type": "limit",
+        "type": "limit",
+        "side": "sell",
+        "position_intent": "sell_to_open",
+        "time_in_force": "day",
+        "limit_price": "2.12",
+        "stop_price": null,
+        "status": "pending_new",
+        "extended_hours": false,
+        "legs": null,
+        "trail_percent": null,
+        "trail_price": null,
+        "hwm": null,
+        "subtag": null,
+        "source": null,
+        "expires_at": "2026-11-03T21:00:00Z"
+      }
+    },
+    {
+      "contrato": "EQT261127P00055000",
+      "orden": {
+        "symbol": "EQT261127P00055000",
+        "qty": "1",
+        "side": "sell",
+        "type": "limit",
+        "limit_price": "2.02",
+        "time_in_force": "day",
+        "position_intent": "sell_to_open",
+        "client_order_id": "fer-garant-141f4974f6414ad081a5a94aeb3a5658"
+      },
+      "garantia_reservada_usd": "5500.0",
+      "estrategia": "put_con_efectivo",
+      "estado": "enviada",
+      "respuesta": {
+        "id": "cbce31a1-c27e-4c8c-8f0b-0add60f3b391",
+        "client_order_id": "fer-garant-141f4974f6414ad081a5a94aeb3a5658",
+        "created_at": "2026-11-03T18:26:13.614433275Z",
+        "updated_at": "2026-11-03T18:26:13.614500125Z",
+        "submitted_at": "2026-11-03T18:26:13.594240135Z",
+        "filled_at": null,
+        "expired_at": null,
+        "canceled_at": null,
+        "failed_at": null,
+        "replaced_at": null,
+        "replaced_by": null,
+        "replaces": null,
+        "asset_id": "75ca96bd-c0ff-43d1-8581-f34bfeaa31e4",
+        "symbol": "EQT261127P00055000",
+        "asset_class": "us_option",
+        "notional": null,
+        "qty": "1",
+        "filled_qty": "0",
+        "filled_avg_price": null,
+        "order_class": "simple",
+        "order_type": "limit",
+        "type": "limit",
+        "side": "sell",
+        "position_intent": "sell_to_open",
+        "time_in_force": "day",
+        "limit_price": "2.02",
+        "stop_price": null,
+        "status": "pending_new",
+        "extended_hours": false,
+        "legs": null,
+        "trail_percent": null,
+        "trail_price": null,
+        "hwm": null,
+        "subtag": null,
+        "source": null,
+        "expires_at": "2026-11-03T21:00:00Z"
+      }
+    },
+    {
+      "contrato": "EQT261113P00055000",
+      "estado": "omitida",
+      "motivo": "Venta sin ventaja suficiente al recotizar"
+    },
+    {
+      "contrato": "COP261127P00148000",
+      "estado": "omitida",
+      "motivo": "Liquidez: open interest insuficiente o desconocido (COP261127P00148000)"
+    },
+    {
+      "contrato": "VLO261218P00470000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00500000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00460000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "VLO261218P00490000",
+      "estado": "omitida",
+      "motivo": "Sin efectivo o acciones libres para garantizar un contrato"
+    },
+    {
+      "contrato": "COP261218P00150000",
+      "estado": "omitida",
+      "motivo": "Venta sin ventaja suficiente al recotizar"
+    },
+    {
+      "contrato": "DVN261204C00040000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    }
+  ],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 0,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 12556,
+      "vertical_call": 29792,
+      "butterfly_put": 11323,
+      "vertical_put": 25317
+    },
+    "por_familia": {},
+    "descartes": {
+      "Quote antigua/futura": 59883,
+      "Spread ancho/cruzado": 19105
+    },
+    "oportunidades": 0,
+    "por_ticker": {}
+  },
+  "paquetes_revisados": [],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 4670,
+      "venta_cubierta": 5930
+    },
+    "descartes": {
+      "Quote antigua/futura": 4809,
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 5748,
+      "venta sin opcion protectora liquida/valida": 50,
+      "Modelo B&S del paquete desactualizado": 43
+    },
+    "oportunidades": 0,
+    "ventas": {
+      "COP261127P00148000": "SIN ENTRADA: 5 spreads: Quote antigua/futura; 7 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "COP261218P00150000": "SIN ENTRADA: 2 spreads: Quote antigua/futura; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "DVN261204C00040000": "SIN ENTRADA: 6 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 5 spreads: Quote antigua/futura",
+      "DVN261218C00057500": "SIN ENTRADA: ninguna opcion protectora aprobada (1 grupo de calibracion insuficiente para este contrato; 1 strike fuera del rango cruzado o validacion insuficiente)",
+      "EQT261113P00055000": "SIN ENTRADA: 1 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261113P00056000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: Quote antigua/futura",
+      "EQT261120P00054000": "SIN ENTRADA: 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 2 spreads: Quote antigua/futura",
+      "EQT261120P00055000": "SIN ENTRADA: 3 spreads: Quote antigua/futura; 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261120P00056000": "SIN ENTRADA: 6 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261127P00055000": "SIN ENTRADA: 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 1 spreads: Quote antigua/futura",
+      "EQT261218P00055000": "SIN ENTRADA: 2 spreads: Quote antigua/futura",
+      "VLO261218C00440000": "SIN ENTRADA: 3 spreads: Quote antigua/futura; 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "VLO261218C00460000": "SIN ENTRADA: 1 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 2 spreads: Quote antigua/futura",
+      "VLO261218P00460000": "SIN ENTRADA: 6 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 6 spreads: Quote antigua/futura",
+      "VLO261218P00470000": "SIN ENTRADA: 7 spreads: Quote antigua/futura; 6 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "VLO261218P00490000": "SIN ENTRADA: 11 spreads: Quote antigua/futura; 4 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "VLO261218P00500000": "SIN ENTRADA: 6 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 10 spreads: Quote antigua/futura"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 988,
+          "venta_cubierta": 1424
+        },
+        "descartes": {
+          "Quote antigua/futura": 1096,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1273,
+          "Modelo B&S del paquete desactualizado": 43
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 962,
+          "venta_cubierta": 1162
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1222,
+          "Quote antigua/futura": 902
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "butterfly": 200,
+          "venta_cubierta": 257
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 266,
+          "Quote antigua/futura": 191
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 2520,
+          "venta_cubierta": 3087
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 2987,
+          "Quote antigua/futura": 2620
+        },
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 11
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 3,
+      "planes_aprobados": 1
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 18,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 38,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 0,
+    "parciales_activas": 0
+  }
+}

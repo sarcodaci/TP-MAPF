@@ -1,0 +1,130 @@
+{
+  "fecha": "2026-10-27 18:38:24.010708+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 30,
+  "modo": "paper",
+  "riesgo": [],
+  "butterflies": [
+    {
+      "paquete": "9e19b234e526c2bd7bc666b6",
+      "ticker": "MPC",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "MPC261218P00570000",
+        "MPC261218P00510000"
+      ],
+      "contrato_vendido": "MPC261218P00570000",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (MPC261218P00570000)"
+    },
+    {
+      "paquete": "c94252552f7cb4eb54e6b639",
+      "ticker": "MPC",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "MPC261218P00570000",
+        "MPC261218P00530000"
+      ],
+      "contrato_vendido": "MPC261218P00570000",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (MPC261218P00570000)"
+    },
+    {
+      "paquete": "eb3110a2265b03158fcd82ef",
+      "ticker": "MPC",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "MPC261218P00570000",
+        "MPC261218P00550000"
+      ],
+      "contrato_vendido": "MPC261218P00570000",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (MPC261218P00570000)"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_detectados": 3,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 5882,
+      "venta_cubierta": 7552
+    },
+    "descartes": {
+      "Quotes no sincronizadas": 1775,
+      "ventaja B&S neta insuficiente o venta sin credito": 9256,
+      "Quote antigua/futura": 2400,
+      "venta sin opcion protectora liquida/valida": 46
+    },
+    "oportunidades": 3,
+    "ventas": {
+      "COP261120P00130000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 spread excesivo; 1 profundidad insuficiente)",
+      "COP261120P00134000": "SIN ENTRADA: 1 spreads: Quotes no sincronizadas",
+      "COP261120P00135000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito; 1 spreads: Quotes no sincronizadas",
+      "COP261218C00130000": "SIN ENTRADA: 8 spreads: Quote antigua/futura",
+      "COP261218P00135000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EOG261218P00145000": "SIN ENTRADA: ninguna opcion protectora aprobada (5 spread excesivo)"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1174,
+          "venta_cubierta": 1688
+        },
+        "descartes": {
+          "Quotes no sincronizadas": 494,
+          "ventaja B&S neta insuficiente o venta sin credito": 626,
+          "Quote antigua/futura": 1742
+        },
+        "candidatos": 0
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 452,
+          "venta_cubierta": 688
+        },
+        "descartes": {
+          "Quotes no sincronizadas": 167,
+          "ventaja B&S neta insuficiente o venta sin credito": 459,
+          "Quote antigua/futura": 514
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 558,
+          "venta_cubierta": 617
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1131,
+          "Quote antigua/futura": 41
+        },
+        "candidatos": 3
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 3698,
+          "venta_cubierta": 4559
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 7040,
+          "Quotes no sincronizadas": 1114,
+          "Quote antigua/futura": 103
+        },
+        "candidatos": 0
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "contrato": "COP261113C00150000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 79% de aciertos"
+    },
+    {
+      "contrato": "COP261113C00145000",
+      "estado": "omitida",
+      "motivo": "Liquidez: open interest insuficiente o desconocido (COP261113C00145000)"
+    }
+  ]
+}

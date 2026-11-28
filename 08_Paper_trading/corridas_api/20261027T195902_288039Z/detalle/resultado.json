@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-10-27 19:58:55.150187+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 29,
+  "modo": "paper",
+  "riesgo": [
+    {
+      "contrato": "COP261113C00145000",
+      "bid": "6.15",
+      "precio_control": "6.15",
+      "fuente_control": "bid",
+      "fecha_control": "2026-10-27T19:58:44.950646343Z",
+      "entrada": "6.6",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    },
+    {
+      "contrato": "COP261120C00160000",
+      "bid": "1.44",
+      "precio_control": "1.44",
+      "fuente_control": "bid",
+      "fecha_control": "2026-10-27T19:58:56.013246938Z",
+      "entrada": "1.63",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    },
+    {
+      "contrato": "VLO261120C00430000",
+      "bid": null,
+      "precio_control": "8.3",
+      "fuente_control": "ultimo_trade_no_bid",
+      "fecha_control": "2026-10-27T19:39:32.089125153Z",
+      "entrada": "8.3",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    }
+  ],
+  "butterflies": [
+    {
+      "estado": "bloqueado_asignacion_o_posicion_ajena"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_revisados": [],
+  "paquetes_detectados": 24,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 6744,
+      "venta_cubierta": 7737
+    },
+    "descartes": {
+      "ventaja B&S neta insuficiente o venta sin credito": 13095,
+      "Quote antigua/futura": 1052,
+      "venta sin opcion protectora liquida/valida": 34,
+      "Quotes no sincronizadas": 310
+    },
+    "oportunidades": 24,
+    "ventas": {
+      "COP261120P00130000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 spread excesivo; 1 profundidad insuficiente)",
+      "COP261120P00137000": "SIN ENTRADA: 3 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120P00145000": "SIN ENTRADA: 10 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "MPC261120P00380000": "SIN ENTRADA: ninguna opcion protectora aprobada (5 spread excesivo; 1 strike fuera del rango calibrado; 1 profundidad insuficiente)",
+      "VLO261106P00400000": "SIN ENTRADA: 8 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "VLO261113P00487500": "SIN ENTRADA: 45 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "VLO261113P00520000": "11 spreads cubiertos candidatos; ver resultado del ejecutor."
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 800,
+          "venta_cubierta": 1166
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1147,
+          "Quote antigua/futura": 819
+        },
+        "candidatos": 0
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 260,
+          "venta_cubierta": 418
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 678
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 728,
+          "venta_cubierta": 783
+        },
+        "descartes": {
+          "Quotes no sincronizadas": 245,
+          "ventaja B&S neta insuficiente o venta sin credito": 1262
+        },
+        "candidatos": 4
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 4956,
+          "venta_cubierta": 5370
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 10008,
+          "Quotes no sincronizadas": 65,
+          "Quote antigua/futura": 233
+        },
+        "candidatos": 20
+      }
+    }
+  },
+  "decisiones": []
+}

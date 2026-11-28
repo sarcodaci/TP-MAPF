@@ -1,0 +1,560 @@
+{
+  "fecha": "2026-11-03 18:49:13.314110+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 14,
+  "modo": "paper",
+  "tiempos_segundos": {
+    "supervision": 8.703,
+    "descarga": 12.657,
+    "calibracion": 3.375,
+    "pendientes": 2.515,
+    "entradas_individuales": 9.265,
+    "ventas_garantizadas": 20.813,
+    "deteccion_payoff": 7.093,
+    "deteccion_bs": 5.812,
+    "entradas_paquetes": 17.219
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 96.766,
+    "duracion_trabajo_segundos": 88.531,
+    "exceso_intervalo_segundos": 78.531,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 32.578
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 17.2,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 14,
+    "descarga": 46,
+    "calibracion": 0,
+    "pendientes": 4,
+    "entradas_individuales": 15,
+    "ventas_garantizadas": 36,
+    "deteccion_payoff": 8,
+    "deteccion_bs": 6,
+    "entradas_paquetes": 29
+  },
+  "riesgo": [
+    {
+      "contrato": "COP261120P00152500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "COP261127P00152500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "DVN261218P00047500",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00054000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261218P00055000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261120P00055000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "COP261218P00130000",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [
+    {
+      "paquete": "6a23c5f68b253f3c96dcb3af",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00110000",
+        "VLO261218C00175000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Quotes no sincronizadas"
+    },
+    {
+      "paquete": "c64f40b37ccd0b389aede6eb",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261113P00555000",
+        "VLO261113P00590000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "61624ecb6a156a29402a4f72",
+      "ticker": "VLO",
+      "estado": "pending_new",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261218C00165000",
+        "VLO261218C00175000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "orden": {
+        "order_class": "mleg",
+        "qty": "13",
+        "type": "limit",
+        "limit_price": "-10.75",
+        "time_in_force": "day",
+        "client_order_id": "fer-bfo-dfea2764865e47fc9c7a487f2e0b5204",
+        "legs": [
+          {
+            "symbol": "VLO261218C00165000",
+            "ratio_qty": "1",
+            "side": "sell",
+            "position_intent": "sell_to_open"
+          },
+          {
+            "symbol": "VLO261218C00175000",
+            "ratio_qty": "1",
+            "side": "buy",
+            "position_intent": "buy_to_open"
+          }
+        ]
+      },
+      "piso_neto_usd": "72.40",
+      "evidencia": "simulacion_indicative",
+      "garantia_reservada_usd": "13033.80",
+      "valor_bs": null,
+      "ventaja_bs_usd": null,
+      "margen_modelo_usd": null,
+      "perdida_liquidacion_inicial_usd": "542.60",
+      "holgura_entrada_usd": "1.00",
+      "techo_economico_entrada": "-10.026",
+      "holgura_stop_usd": "5.0",
+      "profundidad_salida": 13,
+      "oi_verificado": null,
+      "oi_sin_verificar": [],
+      "enviado": true
+    },
+    {
+      "paquete": "3774669bcfd3490e289a85cf",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261127P00540000",
+        "VLO261127P00570000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "4aa357d3cc1fb5c68f05bba9",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "call",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical call por limites de payoff",
+      "symbols": [
+        "VLO261204C00225000",
+        "VLO261204C00240000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "Quotes no sincronizadas"
+    },
+    {
+      "paquete": "b4030832114da19a85b273d2",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "familia": "inconsistencia_vertical",
+      "estructura": "vertical",
+      "estrategia": "vertical_payoff",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put por limites de payoff",
+      "symbols": [
+        "VLO261127P00540000",
+        "VLO261127P00600000"
+      ],
+      "busqueda": "arbitraje_payoff",
+      "contrato_vendido": null,
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "331e50739d342f45cc03750e",
+      "ticker": "COP",
+      "estado": "omitida",
+      "familia": "modelo_vertical",
+      "estructura": "vertical",
+      "estrategia": "venta_cubierta",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put BS",
+      "symbols": [
+        "COP261218P00150000",
+        "COP261218P00130000"
+      ],
+      "busqueda": "modelo_bs",
+      "contrato_vendido": "COP261218P00150000",
+      "motivo": "Hedge del ticker pendiente de finalizar o reconciliar"
+    },
+    {
+      "paquete": "6e6fbd0e1e426ec9d077ff51",
+      "ticker": "EQT",
+      "estado": "omitida",
+      "familia": "modelo_vertical",
+      "estructura": "vertical",
+      "estrategia": "venta_cubierta",
+      "tipo": "put",
+      "numero_patas": 2,
+      "etiqueta_estrategia": "Vertical put BS",
+      "symbols": [
+        "EQT261120P00056000",
+        "EQT261120P00052500"
+      ],
+      "busqueda": "modelo_bs",
+      "contrato_vendido": "EQT261120P00056000",
+      "motivo": "Contrato/paquete con posicion u orden abierta"
+    }
+  ],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [
+    {
+      "contrato": "EQT261106C00054000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: Objetivo neto y ticks exceden el valor de convergencia del modelo"
+    },
+    {
+      "contrato": "COP261218C00150000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 88% de aciertos"
+    },
+    {
+      "contrato": "COP261106C00140000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 93% de aciertos"
+    },
+    {
+      "contrato": "VLO261113P00375000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: Objetivo neto y ticks exceden el valor de convergencia del modelo"
+    },
+    {
+      "contrato": "DVN261106P00044000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "DVN261106C00052000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "EQT261106P00056000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261127P00054000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "COP261120C00130000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "EQT261120P00057500",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "COP261218P00150000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "DVN261106P00050000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "DVN261127P00050000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "VLO261218P00510000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "COP261204P00152500",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    }
+  ],
+  "ventas_garantizadas": [
+    {
+      "contrato": "DVN261106P00044000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "DVN261106C00052000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "EQT261106P00056000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261127P00054000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "EQT261120P00056000",
+      "estado": "omitida",
+      "motivo": "Contrato ya ocupado"
+    },
+    {
+      "contrato": "COP261120C00130000",
+      "estado": "omitida",
+      "motivo": "Acciones del ticker administradas por cobertura automatica"
+    },
+    {
+      "contrato": "EQT261120P00057500",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "COP261218P00150000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "DVN261106P00050000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "DVN261127P00050000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "VLO261218P00510000",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    },
+    {
+      "contrato": "COP261204P00152500",
+      "estado": "omitida",
+      "motivo": "Esperar la conciliacion de las ordenes de paquetes abiertas"
+    }
+  ],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 6,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 12684,
+      "vertical_call": 30018,
+      "butterfly_put": 11449,
+      "vertical_put": 25635
+    },
+    "por_familia": {
+      "inconsistencia_vertical": 6
+    },
+    "descartes": {
+      "Quote antigua/futura": 44560,
+      "Spread ancho/cruzado": 26138
+    },
+    "oportunidades": 6,
+    "por_ticker": {
+      "VLO": {
+        "vertical_put": 3,
+        "vertical_call": 3
+      }
+    }
+  },
+  "paquetes_revisados": [
+    {
+      "paquete": "c895717bd9c82dd398e6a385",
+      "symbols": [
+        "VLO261106C00195000",
+        "VLO261106C00200000"
+      ],
+      "estado": "paquete_cancelado_para_reevaluar",
+      "motivo": "el paquete ya no pasa la validacion actual: Quotes no sincronizadas",
+      "modelo_precio": "payoff",
+      "antiguedad_segundos": 79.651,
+      "limite_anterior": "-6.74",
+      "cantidad_anterior": "1",
+      "estado_broker": "canceled"
+    }
+  ],
+  "paquetes_detectados": 2,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 5478,
+      "venta_cubierta": 6513
+    },
+    "descartes": {
+      "Quote antigua/futura": 4509,
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 6437,
+      "ventaja B&S neta insuficiente o venta sin credito": 1043,
+      "venta sin opcion protectora liquida/valida": 52
+    },
+    "oportunidades": 2,
+    "ventas": {
+      "COP261120C00130000": "SIN ENTRADA: 6 spreads: ventaja preliminar neta insuficiente para recalibrar paquete; 11 spreads: Quote antigua/futura",
+      "COP261204P00152500": "SIN ENTRADA: 6 spreads: Quote antigua/futura; 4 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "COP261218P00150000": "1 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "DVN261106C00052000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 strike fuera del rango cruzado o validacion insuficiente)",
+      "DVN261106P00044000": "SIN ENTRADA: ninguna opcion protectora aprobada (1 strike fuera del rango cruzado o validacion insuficiente; 1 spread excesivo)",
+      "DVN261106P00050000": "SIN ENTRADA: 6 spreads: Quote antigua/futura; 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "DVN261127P00050000": "SIN ENTRADA: 3 spreads: ventaja B&S neta insuficiente o venta sin credito; 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261106P00056000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EQT261120P00056000": "1 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "EQT261120P00057500": "SIN ENTRADA: 5 spreads: Quote antigua/futura; 4 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "EQT261127P00054000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito; 2 spreads: ventaja preliminar neta insuficiente para recalibrar paquete",
+      "VLO261218P00510000": "SIN ENTRADA: 17 spreads: Quote antigua/futura; 3 spreads: ventaja preliminar neta insuficiente para recalibrar paquete"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1226,
+          "venta_cubierta": 1572
+        },
+        "descartes": {
+          "Quote antigua/futura": 1106,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 1518,
+          "ventaja B&S neta insuficiente o venta sin credito": 173
+        },
+        "candidatos": 1
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 782,
+          "venta_cubierta": 933
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 951,
+          "Quote antigua/futura": 625,
+          "ventaja B&S neta insuficiente o venta sin credito": 139
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "venta_cubierta": 273,
+          "butterfly": 222
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 62,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 279,
+          "Quote antigua/futura": 153
+        },
+        "candidatos": 1
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 3248,
+          "venta_cubierta": 3735
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 3689,
+          "Quote antigua/futura": 2625,
+          "ventaja B&S neta insuficiente o venta sin credito": 669
+        },
+        "candidatos": 0
+      }
+    },
+    "por_familia": {
+      "modelo_vertical": 2
+    },
+    "ajustes_referencia_comun": 15
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 4,
+      "planes_aprobados": 0
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 6
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 2
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 111,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 47,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 1,
+    "parciales_activas": 0
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-10-27 18:19:23.163988+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 12,
+  "modo": "paper",
+  "riesgo": [],
+  "butterflies": [
+    {
+      "paquete": "c56d32dd9b25c17ad6fbdae0",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "VLO261113P00517500",
+        "VLO261113P00485000"
+      ],
+      "contrato_vendido": "VLO261113P00517500",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (VLO261113P00517500)"
+    },
+    {
+      "paquete": "5b7fa5874d40272af29d655a",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "VLO261113P00517500",
+        "VLO261113P00490000"
+      ],
+      "contrato_vendido": "VLO261113P00517500",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (VLO261113P00517500)"
+    },
+    {
+      "paquete": "0c5ef44f98ae135643a4e97c",
+      "ticker": "COP",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "COP261218C00125000",
+        "COP261218C00145000"
+      ],
+      "contrato_vendido": "COP261218C00125000",
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_detectados": 3,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 5566,
+      "venta_cubierta": 7187
+    },
+    "descartes": {
+      "ventaja B&S neta insuficiente o venta sin credito": 10372,
+      "Quote antigua/futura": 2362,
+      "venta sin opcion protectora liquida/valida": 46,
+      "Quotes no sincronizadas": 16
+    },
+    "oportunidades": 3,
+    "ventas": {
+      "COP261120P00130000": "SIN ENTRADA: ninguna opcion protectora aprobada (2 spread excesivo; 1 profundidad insuficiente)",
+      "COP261218C00125000": "1 spreads cubiertos candidatos; ver resultado del ejecutor."
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1020,
+          "venta_cubierta": 1567
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1100,
+          "Quote antigua/futura": 1486
+        },
+        "candidatos": 1
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 490,
+          "venta_cubierta": 755
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 444,
+          "Quote antigua/futura": 785,
+          "Quotes no sincronizadas": 16
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 434,
+          "venta_cubierta": 537
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 971
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 3622,
+          "venta_cubierta": 4328
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 7857,
+          "Quote antigua/futura": 91
+        },
+        "candidatos": 2
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "contrato": "COP261030C00152500",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 82% de aciertos"
+    }
+  ]
+}

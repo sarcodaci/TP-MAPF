@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-10-28 13:45:44.162619+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 7,
+  "modo": "paper",
+  "riesgo": [
+    {
+      "contrato": "COP261113C00145000",
+      "bid": "5.49",
+      "precio_control": "5.49",
+      "fuente_control": "bid",
+      "fecha_control": "2026-10-28T13:45:41.114530963Z",
+      "entrada": "6.6",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    },
+    {
+      "contrato": "COP261120C00160000",
+      "bid": "1.43",
+      "precio_control": "1.43",
+      "fuente_control": "bid",
+      "fecha_control": "2026-10-28T13:45:40.275741829Z",
+      "entrada": "1.63",
+      "stop_loss": null,
+      "cierre_por_perdida_activo": false,
+      "estado": "vigilando"
+    },
+    {
+      "contrato": "VLO261120C00430000",
+      "estado": "stop_no_evaluable",
+      "motivo": "Sin quote, trade ni barra reciente: stop no evaluable"
+    }
+  ],
+  "butterflies": [
+    {
+      "estado": "bloqueado_asignacion_o_posicion_ajena"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_revisados": [],
+  "paquetes_detectados": 4,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 1778,
+      "venta_cubierta": 2475
+    },
+    "descartes": {
+      "ventaja B&S neta insuficiente o venta sin credito": 3280,
+      "venta sin opcion protectora liquida/valida": 27,
+      "Quote antigua/futura": 936,
+      "Quotes no sincronizadas": 33
+    },
+    "oportunidades": 4,
+    "ventas": {},
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 528,
+          "venta_cubierta": 698
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 703,
+          "Quote antigua/futura": 499,
+          "Quotes no sincronizadas": 24
+        },
+        "candidatos": 0
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 248,
+          "venta_cubierta": 316
+        },
+        "descartes": {
+          "Quote antigua/futura": 437,
+          "ventaja B&S neta insuficiente o venta sin credito": 118,
+          "Quotes no sincronizadas": 9
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 354,
+          "venta_cubierta": 458
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 809
+        },
+        "candidatos": 3
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 648,
+          "venta_cubierta": 1003
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1650
+        },
+        "candidatos": 1
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "contrato": "VLO261120C00390000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 86% de aciertos"
+    }
+  ]
+}

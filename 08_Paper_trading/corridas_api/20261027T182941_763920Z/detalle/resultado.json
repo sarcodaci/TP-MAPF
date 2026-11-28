@@ -1,0 +1,156 @@
+{
+  "fecha": "2026-10-27 18:29:37.521468+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 22,
+  "modo": "paper",
+  "riesgo": [],
+  "butterflies": [
+    {
+      "paquete": "dfa772883176c330ca8eb618",
+      "ticker": "MPC",
+      "estado": "omitida",
+      "estrategia": "butterfly",
+      "symbols": [
+        "MPC261218P00450000",
+        "MPC261218P00510000",
+        "MPC261218P00570000"
+      ],
+      "contrato_vendido": null,
+      "motivo": "Liquidez: open interest insuficiente o desconocido (MPC261218P00510000)"
+    },
+    {
+      "paquete": "9e19b234e526c2bd7bc666b6",
+      "ticker": "MPC",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "MPC261218P00570000",
+        "MPC261218P00510000"
+      ],
+      "contrato_vendido": "MPC261218P00570000",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (MPC261218P00570000)"
+    },
+    {
+      "paquete": "c94252552f7cb4eb54e6b639",
+      "ticker": "MPC",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "MPC261218P00570000",
+        "MPC261218P00530000"
+      ],
+      "contrato_vendido": "MPC261218P00570000",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (MPC261218P00570000)"
+    },
+    {
+      "paquete": "a3fbe9ce7e21a9d3ea8e2db8",
+      "ticker": "VLO",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "VLO261113P00492500",
+        "VLO261113P00475000"
+      ],
+      "contrato_vendido": "VLO261113P00492500",
+      "motivo": "Liquidez: fecha de open interest ausente o invalida (VLO261113P00492500)"
+    },
+    {
+      "paquete": "c98e148bc40bd140d3c8eae6",
+      "ticker": "COP",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "COP261218C00135000",
+        "COP261218C00155000"
+      ],
+      "contrato_vendido": "COP261218C00135000",
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    },
+    {
+      "paquete": "4a4ecf23bb81520afc44a205",
+      "ticker": "COP",
+      "estado": "omitida",
+      "estrategia": "venta_cubierta",
+      "symbols": [
+        "COP261218C00135000",
+        "COP261218C00145000"
+      ],
+      "contrato_vendido": "COP261218C00135000",
+      "motivo": "La inconsistencia desaparecio al recotizar"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_detectados": 6,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 5624,
+      "venta_cubierta": 7360
+    },
+    "descartes": {
+      "ventaja B&S neta insuficiente o venta sin credito": 10701,
+      "venta sin opcion protectora liquida/valida": 46,
+      "Quotes no sincronizadas": 973,
+      "Quote antigua/futura": 1304
+    },
+    "oportunidades": 6,
+    "ventas": {
+      "COP261120P00134000": "SIN ENTRADA: ninguna opcion protectora aprobada (6 spread excesivo; 1 profundidad insuficiente)",
+      "COP261120P00135000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261218C00135000": "2 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "EOG261106P00155000": "SIN ENTRADA: ninguna opcion protectora aprobada (9 spread excesivo)",
+      "EOG261218P00140000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 spread excesivo)",
+      "MPC261120P00430000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1060,
+          "venta_cubierta": 1568
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1760,
+          "Quotes no sincronizadas": 790,
+          "Quote antigua/futura": 76
+        },
+        "candidatos": 2
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 426,
+          "venta_cubierta": 656
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 757,
+          "Quote antigua/futura": 317,
+          "Quotes no sincronizadas": 8
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 732,
+          "venta_cubierta": 786
+        },
+        "descartes": {
+          "Quotes no sincronizadas": 175,
+          "ventaja B&S neta insuficiente o venta sin credito": 568,
+          "Quote antigua/futura": 772
+        },
+        "candidatos": 3
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 3406,
+          "venta_cubierta": 4350
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 7616,
+          "Quote antigua/futura": 139
+        },
+        "candidatos": 1
+      }
+    }
+  },
+  "decisiones": []
+}

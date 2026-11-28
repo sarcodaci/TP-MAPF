@@ -1,0 +1,190 @@
+{
+  "fecha": "2026-11-16 17:35:30.081349+00:00",
+  "cuenta": "5f61f0858390fb7f",
+  "enviar": true,
+  "ciclo": 139,
+  "modo": "paper",
+  "modelo_precio": "heston",
+  "aperturas_habilitadas": true,
+  "tiempos_segundos": {
+    "supervision": 5.827,
+    "descarga": 7.781,
+    "calibracion": 13.219,
+    "pendientes": 0.046,
+    "entradas_individuales": 1.579,
+    "deteccion_payoff": 3.391,
+    "deteccion_bs": 0.047,
+    "entradas_paquetes": 0.0
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 34.016,
+    "duracion_trabajo_segundos": 32.547,
+    "exceso_intervalo_segundos": 22.547,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 17.718
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 0.0,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 10,
+    "descarga": 30,
+    "calibracion": 10,
+    "pendientes": 0,
+    "entradas_individuales": 3,
+    "deteccion_payoff": 5,
+    "deteccion_bs": 0,
+    "entradas_paquetes": 0
+  },
+  "riesgo": [
+    {
+      "contrato": "VLO261120P00350000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261218P00060000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "EQT261113P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261120P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261127P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261218P00057500",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 0,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 6829,
+      "vertical_call": 15966,
+      "butterfly_put": 6725,
+      "vertical_put": 16463
+    },
+    "por_familia": {},
+    "descartes": {
+      "Quote antigua/futura": 18497,
+      "Spread ancho/cruzado": 27040,
+      "Quotes no sincronizadas": 8
+    },
+    "oportunidades": 0,
+    "por_ticker": {}
+  },
+  "paquetes_revisados": [],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 318,
+      "venta_cubierta": 552
+    },
+    "descartes": {
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 496,
+      "Modelo Heston del paquete desactualizado": 373,
+      "venta sin opcion protectora liquida/valida": 24,
+      "Liquidacion inicial y holgura consumen stop: 46.60+5.0 >= 50.0 USD/unidad": 1
+    },
+    "oportunidades": 0,
+    "ventas": {},
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 8,
+          "venta_cubierta": 31
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 24,
+          "Modelo Heston del paquete desactualizado": 15
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "venta_cubierta": 42,
+          "butterfly": 14
+        },
+        "descartes": {
+          "Modelo Heston del paquete desactualizado": 28,
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 28
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "butterfly": 2,
+          "venta_cubierta": 4
+        },
+        "descartes": {
+          "Modelo Heston del paquete desactualizado": 6
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 294,
+          "venta_cubierta": 475
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 444,
+          "Modelo Heston del paquete desactualizado": 324,
+          "Liquidacion inicial y holgura consumen stop: 46.60+5.0 >= 50.0 USD/unidad": 1
+        },
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 0,
+    "modelo_precio": "heston"
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 0,
+      "planes_aprobados": 0
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 593,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 0,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 0,
+    "parciales_activas": 0
+  }
+}

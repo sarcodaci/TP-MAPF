@@ -1,0 +1,189 @@
+{
+  "fecha": "2026-11-24 20:13:58.264522+00:00",
+  "cuenta": "5f61f0858390fb7f",
+  "enviar": true,
+  "ciclo": 178,
+  "modo": "paper",
+  "modelo_precio": "heston",
+  "aperturas_habilitadas": true,
+  "tiempos_segundos": {
+    "supervision": 14.062,
+    "descarga": 21.422,
+    "calibracion": 84.062,
+    "pendientes": 0.141,
+    "entradas_individuales": 2.219,
+    "ventas_garantizadas": 0.016,
+    "deteccion_payoff": 6.437,
+    "deteccion_bs": 0.484,
+    "entradas_paquetes": 0.0
+  },
+  "rendimiento": {
+    "intervalo_objetivo_segundos": 10,
+    "intervalo_real_segundos": 98.938,
+    "duracion_trabajo_segundos": 130.297,
+    "exceso_intervalo_segundos": 120.297,
+    "espera_programada_segundos": 0.0,
+    "supervision_segundos": 81.531
+  },
+  "etapa_actual": "ciclo_completado",
+  "en_proceso": false,
+  "segundos_etapa": 0.0,
+  "etapa_completada": true,
+  "consultas_por_etapa": {
+    "supervision": 10,
+    "descarga": 34,
+    "calibracion": 35,
+    "pendientes": 0,
+    "entradas_individuales": 3,
+    "ventas_garantizadas": 0,
+    "deteccion_payoff": 5,
+    "deteccion_bs": 0,
+    "entradas_paquetes": 0
+  },
+  "riesgo": [
+    {
+      "contrato": "VLO261120P00350000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261113P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261120P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "EQT261127P00051000",
+      "estado": "revisar_asignacion_o_cierre_externo"
+    },
+    {
+      "contrato": "DVN261204P00048000",
+      "estado": "cierre_bloqueado",
+      "motivo": "Quote de cierre antigua o futura"
+    },
+    {
+      "contrato": "VLO261218P00430000",
+      "estado": "mantener_venta_garantizada"
+    },
+    {
+      "contrato": "VLO261218P00415000",
+      "estado": "mantener_venta_garantizada"
+    }
+  ],
+  "butterflies": [],
+  "entradas_revisadas": [],
+  "modelos_actualizados": true,
+  "decisiones": [],
+  "ventas_garantizadas": [],
+  "busqueda_butterfly_arbitraje": true,
+  "butterflies_arbitraje_detectadas": 0,
+  "busqueda_inconsistencias": {
+    "familia": "inconsistencia_payoff",
+    "analizadas": {
+      "butterfly_call": 5406,
+      "vertical_call": 13489,
+      "butterfly_put": 8004,
+      "vertical_put": 20179
+    },
+    "por_familia": {},
+    "descartes": {
+      "Quote antigua/futura": 32669,
+      "Spread ancho/cruzado": 14409
+    },
+    "oportunidades": 0,
+    "por_ticker": {}
+  },
+  "paquetes_revisados": [],
+  "paquetes_detectados": 0,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "venta_cubierta": 1184,
+      "butterfly": 926
+    },
+    "descartes": {
+      "ventaja preliminar neta insuficiente para recalibrar paquete": 1085,
+      "venta sin opcion protectora liquida/valida": 18,
+      "Modelo Heston del paquete desactualizado": 1025
+    },
+    "oportunidades": 0,
+    "ventas": {},
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "venta_cubierta": 745,
+          "butterfly": 590
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 709,
+          "Modelo Heston del paquete desactualizado": 626
+        },
+        "candidatos": 0
+      },
+      "DVN": {
+        "analizadas": {
+          "butterfly": 324,
+          "venta_cubierta": 407
+        },
+        "descartes": {
+          "ventaja preliminar neta insuficiente para recalibrar paquete": 376,
+          "Modelo Heston del paquete desactualizado": 355
+        },
+        "candidatos": 0
+      },
+      "EQT": {
+        "analizadas": {
+          "butterfly": 12,
+          "venta_cubierta": 32
+        },
+        "descartes": {
+          "Modelo Heston del paquete desactualizado": 44
+        },
+        "candidatos": 0
+      },
+      "VLO": {
+        "analizadas": {},
+        "descartes": {},
+        "candidatos": 0
+      }
+    },
+    "por_familia": {},
+    "ajustes_referencia_comun": 0,
+    "modelo_precio": "heston"
+  },
+  "busquedas": {
+    "modelo_individual": {
+      "etiqueta": "Opción individual frente al modelo",
+      "habilitada": true,
+      "candidatas": 0,
+      "planes_aprobados": 0
+    },
+    "inconsistencia_vertical": {
+      "etiqueta": "Inconsistencia de precios: vertical call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "inconsistencia_butterfly": {
+      "etiqueta": "Inconsistencia de precios: butterfly call/put",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_vertical": {
+      "etiqueta": "Spread de crédito frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    },
+    "modelo_butterfly": {
+      "etiqueta": "Butterfly frente al modelo",
+      "habilitada": true,
+      "candidatas": 0
+    }
+  },
+  "supervisiones_durante_analisis": 755,
+  "ejecucion_paquetes": {
+    "aperturas_aceptadas_hoy": 0,
+    "aperturas_con_fills_hoy": 0,
+    "pendientes_sin_fills": 0,
+    "parciales_activas": 0
+  }
+}

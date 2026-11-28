@@ -1,0 +1,129 @@
+{
+  "fecha": "2026-10-27 19:40:12.505522+00:00",
+  "cuenta": "6821bd5ff4c9fa11",
+  "enviar": true,
+  "ciclo": 16,
+  "modo": "paper",
+  "riesgo": [
+    {
+      "contrato": "COP261113C00145000",
+      "estado": "stop_no_evaluable",
+      "motivo": "Sin quote, trade ni barra reciente: stop no evaluable"
+    },
+    {
+      "contrato": "COP261120C00160000",
+      "estado": "stop_no_evaluable",
+      "motivo": "Sin quote, trade ni barra reciente: stop no evaluable"
+    }
+  ],
+  "butterflies": [
+    {
+      "estado": "bloqueado_asignacion_o_posicion_ajena"
+    }
+  ],
+  "entradas_revisadas": [],
+  "paquetes_revisados": [],
+  "paquetes_detectados": 55,
+  "busqueda_paquetes": {
+    "analizadas": {
+      "butterfly": 9708,
+      "venta_cubierta": 11280
+    },
+    "descartes": {
+      "Quote antigua/futura": 3163,
+      "ventaja B&S neta insuficiente o venta sin credito": 17676,
+      "venta sin opcion protectora liquida/valida": 44,
+      "Quotes no sincronizadas": 94
+    },
+    "oportunidades": 55,
+    "ventas": {
+      "COP261106P00138000": "SIN ENTRADA: ninguna opcion protectora aprobada (13 spread excesivo)",
+      "COP261106P00139000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "COP261120C00130000": "4 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "COP261120P00134000": "SIN ENTRADA: ninguna opcion protectora aprobada (7 spread excesivo)",
+      "COP261120P00135000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EOG261218P00140000": "SIN ENTRADA: ninguna opcion protectora aprobada (4 spread excesivo)",
+      "EOG261218P00145000": "SIN ENTRADA: 1 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "EOG261218P00150000": "SIN ENTRADA: 2 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "MPC261120C00370000": "1 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "MPC261218P00380000": "SIN ENTRADA: 1 spreads: Quote antigua/futura; 2 spreads: ventaja B&S neta insuficiente o venta sin credito",
+      "VLO261113P00487500": "3 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "VLO261113P00520000": "26 spreads cubiertos candidatos; ver resultado del ejecutor.",
+      "VLO261218C00500000": "SIN ENTRADA: ninguna opcion protectora aprobada (8 strike fuera del rango calibrado; 1 profundidad insuficiente; 1 spread excesivo)"
+    },
+    "por_ticker": {
+      "COP": {
+        "analizadas": {
+          "butterfly": 1498,
+          "venta_cubierta": 2046
+        },
+        "descartes": {
+          "Quote antigua/futura": 2311,
+          "ventaja B&S neta insuficiente o venta sin credito": 1149,
+          "Quotes no sincronizadas": 80
+        },
+        "candidatos": 4
+      },
+      "EOG": {
+        "analizadas": {
+          "butterfly": 696,
+          "venta_cubierta": 1032
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1067,
+          "Quote antigua/futura": 661
+        },
+        "candidatos": 0
+      },
+      "MPC": {
+        "analizadas": {
+          "butterfly": 780,
+          "venta_cubierta": 824
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 1412,
+          "Quote antigua/futura": 191
+        },
+        "candidatos": 1
+      },
+      "VLO": {
+        "analizadas": {
+          "butterfly": 6734,
+          "venta_cubierta": 7378
+        },
+        "descartes": {
+          "ventaja B&S neta insuficiente o venta sin credito": 14048,
+          "Quotes no sincronizadas": 14
+        },
+        "candidatos": 50
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "contrato": "COP261030C00155000",
+      "estado": "omitida",
+      "motivo": "El limite ejecutable consume la ventaja minima del modelo"
+    },
+    {
+      "contrato": "EOG261106C00165000",
+      "estado": "omitida",
+      "motivo": "Orden del contrato pendiente de finalizar o reconciliar"
+    },
+    {
+      "contrato": "COP261120C00155000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 91% de aciertos"
+    },
+    {
+      "contrato": "COP261113C00155000",
+      "estado": "omitida",
+      "motivo": "Plan de riesgo: breakeven exige 95% de aciertos"
+    },
+    {
+      "contrato": "COP261120C00160000",
+      "estado": "omitida",
+      "motivo": "Posicion existente"
+    }
+  ]
+}
