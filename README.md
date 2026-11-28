@@ -16,7 +16,6 @@ fuente LaTeX, figura del informe, guion ni documento de auditoría o desarrollo.
 - `Resultados/`: resultados finales de calibración, modelos, cobertura, stress,
   backtest y paper trading; se excluyen los ensayos y diagnósticos de desarrollo.
 - `Bibliografia esencial/`: los cuatro papers usados como fuentes del código.
-- `Entregables/TP1_Presentacion.pptx`: presentación original de Parte 1.
 - `Entregables/AI_LOG.md`: registro de uso de IA.
 - `Entregables/IA_LOG_interacciones_recuperadas_20261127.md`: prompts y respuestas
   recuperados. `AI_LOG_antecedentes.md` conserva la bitácora histórica anterior.
